@@ -71,6 +71,17 @@ recuentos no cambian y la lista de fallos sigue vacía.
 recuentos no cambian y la lista de fallos sigue vacía.
 `resultado-2.13.4.json` corresponde a la 2.13.4 (meperidina retirada y rescates
 del conversor); los recuentos no cambian y la lista de fallos sigue vacía.
+`resultado-2.14.0.json` y `resultado-2.14.1.json` corresponden al rediseño de la
+interfaz; `resultado-2.15.0.json` y `resultado-2.15.1.json`, a la función
+Trayectoria y su corrección (que además tiene su propia prueba,
+`verificar-trayectoria.mjs`); y `resultado-2.15.2.json`, al registro del origen
+de las visitas, cuya comprobación está en `verificar-integridad.mjs` (ver
+`INTEGRIDAD.md`). En todas, los recuentos son los de la 2.13.4 (48 fichas, 47
+escalas, 372 ítems, 1 277 opciones y 68 umbrales) y la lista de fallos sigue
+vacía.
+`resultado-2.16.0.json` corresponde a la 2.16.0 (rediseño de la navegación y de
+las entradas: solo presentación, en `ui-v5.css` y `ui-v5.js`); los recuentos no
+cambian y la lista de fallos sigue vacía.
 `resultado-2.17.0.json` corresponde a la 2.17.0 (navegación simplificada: solo
 cambia la capa de presentación); los recuentos y los resultados de las cinco
 pruebas son idénticos a los de la 2.16.0 salvo la huella, la fecha y la versión.
@@ -117,15 +128,6 @@ node verificacion/verificar-vacunacion.mjs index.html > resultado-vacunacion.jso
 Los resultados esperados los redactó el asistente a partir del consenso y los
 validó el autor; la prueba verifica que la aplicación los cumpla, no que el
 consenso sea correcto.
-
-`resultado-2.14.0.json` y `resultado-2.14.1.json` corresponden al rediseño de la
-interfaz; `resultado-2.15.0.json` y `resultado-2.15.1.json`, a la función
-Trayectoria y su corrección (que además tiene su propia prueba,
-`verificar-trayectoria.mjs`); y `resultado-2.15.2.json`, al registro del origen
-de las visitas, cuya comprobación está en `verificar-integridad.mjs` (ver
-`INTEGRIDAD.md`). En todas, los recuentos son los de la 2.13.4 (48 fichas, 47
-escalas, 372 ítems, 1 277 opciones y 68 umbrales) y la lista de fallos sigue
-vacía.
 
 ## Prueba del puntaje global del CDR
 

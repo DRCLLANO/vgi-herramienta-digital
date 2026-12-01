@@ -4,9 +4,9 @@
 
 Documento de respaldo del depósito. Su núcleo describe la versión 2.10.6 de la
 herramienta, la que analiza el manuscrito enviado a la Revista Española de
-Geriatría y Gerontología. Las secciones 3, 4, 6.1, 8, 10 y 12 se han ampliado
-con las versiones posteriores; última actualización: versión 2.15.2, 19 de
-noviembre de 2026.
+Geriatría y Gerontología. Las secciones 3, 4, 6, 8, 9, 10, 11 y 12 se han
+ampliado con las versiones posteriores; última actualización: versión 2.18.1, 1
+de diciembre de 2026.
 
 Autor del desarrollo: Cristian Camilo Llano Ceballos, médico geriatra.
 ORCID 0000-0001-9745-3863.
@@ -145,6 +145,23 @@ línea Co-Authored-By, para que el historial de Git distinga quién hizo cada
 cambio. La rama principal sigue protegida: ningún cambio
 entra sin esa verificación ni sin la aprobación del autor.
 
+En la 2.16.0 y la 2.17.0 el asistente construyó primero un prototipo aparte,
+que el autor revisó; con su aprobación subió cada rama y abrió la solicitud de
+cambio (#10 y #11). El autor fusionó la #10, y la #11 quedó fusionada el mismo
+día. Por un descuido del asistente, el commit de la 2.16.0 (1d09c0e) quedó con
+el autor como autor de Git en lugar de "Claude"; la línea Co-Authored-By sí
+identifica al asistente.
+
+El 27 de noviembre de 2026 el autor amplió la autorización y la dejó escrita en
+`AGENTS.md`: el asistente puede subir una rama, fusionarla en la rama principal
+con la verificación de GitHub en verde y crear el release, siempre que antes
+pida confirmación en la conversación y reciba un sí expreso para esa acción.
+Con esa regla el asistente fusionó la 2.18.0 y la 2.18.1 (solicitudes #12 y
+#13). Los commits de ese día llevan al autor como autor de Git y la línea
+Co-Authored-By del asistente, así que la convención de autoría de los commits
+no es uniforme y queda pendiente de fijarse. Los releases no se pudieron crear
+desde la sesión del asistente y siguen a cargo del autor.
+
 Los coautores del manuscrito que describe este trabajo no participaron en la
 construcción de la herramienta. La autoría del software corresponde
 exclusivamente a Cristian Camilo Llano Ceballos.
@@ -222,6 +239,36 @@ llega desde enlaces institucionales (2.15.2; sección 8.14). Ninguna de estas
 versiones modifica instrumentos, ítems, opciones de respuesta, reglas de
 cálculo, puntos de corte ni interpretaciones; la Trayectoria reutiliza los
 puntajes de las escalas existentes.
+
+### Iteración 6 · 25 y 26 de noviembre de 2026 · navegación
+
+Producto: rediseño de la navegación y de las entradas (2.16.0) y su
+simplificación (2.17.0). La 2.16.0 muestra en el Inicio una rueda de los cinco
+ejes, con cada arco proporcional a sus instrumentos, y módulos por eje con sus
+grupos desplegables; da a cada eje una banda de entrada con filtros por tipo e
+índice de grupos; da a la Trayectoria una entrada propia con la gráfica de
+basal, ingreso y alta de las piezas de difusión, y muestra en las fichas, en
+pantallas anchas, un mapa de sus ítems. El autor pidió el rediseño, revisó el
+prototipo y decidió dos ajustes: esa entrada de Trayectoria y el rótulo "VGI
+Digital: Valoración Geriátrica Integral" en el Inicio. Al día siguiente, a
+partir de una crítica externa de la interfaz que el autor llevó a la sesión, la
+2.17.0 dejó la barra en cuatro destinos (Inicio, Escalas, Resumen y
+Trayectoria), concentró el Inicio en un buscador, las favoritas y recientes y
+una ficha por eje, y retiró elementos repetidos de la biblioteca. Ninguna de
+las dos versiones modifica escalas, puntajes, puntos de corte,
+interpretaciones, conversor ni Trayectoria (sección 6.2).
+
+### Iteración 7 · 27 de noviembre de 2026 · vacunación
+
+Producto: sección Vacunas, de promoción y prevención, con las recomendaciones
+de vacunación del adulto mayor del Consenso Colombiano de Vacunación en el
+Adulto 2026 de la Asociación Colombiana de Medicina Interna (2.18.0), y su
+rediseño como menú de recomendaciones y registro de las vacunas que el paciente
+tiene (2.18.1). El contenido se escribió, se cotejó con las fuentes y se aprobó
+antes de programarlo; las decisiones del autor constan en la sección 9. Por
+decisión del autor, la sección no está dentro de un eje sino en la barra de
+navegación, debajo de Resumen. No es una escala: ninguna escala, puntaje, punto
+de corte ni interpretación cambia, y las 48 fichas son las mismas.
 
 El historial completo de versiones, con el cambio introducido en cada una, está
 en [`CHANGELOG.md`](CHANGELOG.md) y se reproduce dentro de la propia
@@ -319,11 +366,29 @@ Mini-Cog una afirmación de permiso que no consta documentada. Las cifras de la
 tabla anterior siguen siendo válidas para todas ellas.
 
 Desde la 2.11.0 la herramienta tiene 47 escalas y el conversor (48 fichas). La
-prueba automática de la 2.13.4 a la 2.15.2 da los mismos recuentos en todas
+prueba automática de la 2.13.4 a la 2.18.1 da los mismos recuentos en todas
 esas versiones: 372 ítems, 1 277 opciones de respuesta, 68 umbrales derivados,
 34 escalas sumativas y 13 algorítmicas, sin fallos
 (`verificacion/resultado-<versión>.json`). La presentación se reparte desde la
-2.14.0 entre `ui-v3.css`, `ui-v4.css` y `ui-motion.css`.
+2.14.0 entre `ui-v3.css`, `ui-v4.css` y `ui-motion.css`, y desde la 2.16.0
+también en `ui-v5.css` y `ui-v5.js` (sección 6.2).
+
+### 6.2 Capa de presentación y sección de vacunación (2.16.0 a 2.18.1)
+
+La 2.16.0 separó parte de la lógica de presentación en un archivo de script
+propio, `ui-v5.js`, que se carga después del núcleo. Sustituye solo las
+funciones que pintan el Inicio, la biblioteca de cada eje, las tarjetas y la
+barra de navegación, y añade la entrada de Trayectoria; sus cifras se calculan
+de los datos de la aplicación y no los modifica. La 2.17.0 cambió solo ese
+archivo y `ui-v5.css`.
+
+La 2.18.0 añadió `vacunacion.js` y `vacunacion.css`: un motor de reglas con las
+recomendaciones del consenso, que toma la edad y las condiciones que se marcan
+y, si ya están registrados en el resumen de la VGI, el fenotipo de Fried, la
+CFS, el Barthel y el MNA-SF. No define ni modifica ninguna escala. Como el
+resumen de la VGI y la Trayectoria, la vacunación vive solo en memoria: no
+guarda ni transmite datos. Su prueba, `verificar-vacunacion.mjs`, se describe en
+`verificacion/LEEME.md`.
 
 ## 7. Atribución bibliográfica de los instrumentos
 
@@ -789,6 +854,12 @@ prueba específica en el entorno de uso.
 El registro de incidentes es retrospectivo, no concurrente, salvo los de las
 secciones 8.13 y 8.14, que se documentaron el mismo día en que ocurrieron.
 
+Las recomendaciones de vacunación siguen un consenso nacional de 2026 y algunos
+criterios del autor, que la aplicación señala como tales. Su prueba comprueba
+que la herramienta cumple los resultados esperados, que redactó el asistente a
+partir del consenso y validó el autor, no que el consenso ni esos criterios
+sean correctos.
+
 Las estadísticas de uso dependen de un servicio externo (GoatCounter) y de su
 forma de agrupar sesiones. No cuentan el uso sin conexión ni las visitas desde
 navegadores que bloquean rastreadores, y antes de la 2.15.2 subestimaban el
@@ -828,7 +899,10 @@ terceros.
 
 El desarrollo es original del autor. Se usaron dos modelos de lenguaje: Claude
 (Anthropic) en todo el desarrollo de contenido y ChatGPT (OpenAI) en las
-versiones 2.10.1 y 2.10.4. Conforme a las recomendaciones del ICMJE y del COPE,
+versiones 2.10.1 y 2.10.4. En la 2.14.0 y la 2.17.0 el autor llevó a la sesión
+críticas de la interfaz hechas con otras herramientas de inteligencia
+artificial (en la 2.14.0, ChatGPT); sirvieron como insumo y no dejaron código
+en el repositorio. Conforme a las recomendaciones del ICMJE y del COPE,
 ninguna herramienta de inteligencia artificial cumple los criterios de
 autoría, dado que no puede asumir responsabilidad por el contenido ni aprobar
 la versión final; su uso se declara en la sección de métodos del manuscrito y
@@ -856,3 +930,8 @@ etiqueta de origen (`utm_source`, por ejemplo la del enlace de una asociación),
 se registra además esa etiqueta como el evento `origen/<etiqueta>`. Solo se
 acepta una etiqueta corta de letras, números y guiones, y no se registra ningún
 otro dato. La sección Privacidad de la aplicación lo declara.
+
+La sección de vacunación (desde la 2.18.0) trabaja solo en memoria: la edad,
+las condiciones y las vacunas registradas no se guardan en el dispositivo ni se
+transmiten, y su prueba comprueba que no quede ningún dato en el
+almacenamiento.
