@@ -3,6 +3,151 @@
 Transcrito del historial que la propia aplicación muestra en su sección
 "Acerca de".
 
+## 2.18.1
+
+Vacunas, rediseño a petición del autor: de una lista para llenar a un menú de
+recomendaciones. Las reglas, los puntos de corte y las recomendaciones de la
+2.18.0 no cambian; ninguna escala, puntaje, punto de corte ni interpretación
+cambia; el conversor y la Trayectoria no cambian.
+
+- Paso 1, contexto del paciente: edad y condiciones; el fenotipo de Fried, la
+  CFS, el Barthel y el MNA-SF quedan en un apartado plegable y se siguen
+  tomando del resumen de la VGI cuando ya están registrados.
+- Paso 2, vacunas recomendadas: menú desplegable agrupado en "Indicadas", "A
+  considerar según el caso" y "Contraindicadas"; cada vacuna se abre para ver
+  su esquema, el motivo con la afirmación del consenso y sus notas. Las que no
+  están indicadas por ahora (fiebre amarilla y dengue sin exposición) se
+  resumen en una línea.
+- Paso 3, cuáles tiene: un toque en "La tiene" o "No la tiene" por vacuna; el
+  año o las dosis son opcionales. En el neumococo, al marcar que la tiene se
+  elige cuál recibió y el menú da el paso siguiente.
+- Texto para copiar: empieza por las vacunas aplicadas (con año o dosis si se
+  registraron) y sigue con las indicadas pendientes o sin dato, las que pueden
+  considerarse y las contraindicadas. En el resumen de la VGI, el bloque dice
+  cuántas de las indicadas están aplicadas.
+- Se retiran la columna y las menciones al PAI, por decisión del autor, y la
+  lista de siete estados por vacuna.
+
+## 2.18.0
+
+Función nueva: Vacunas (promoción y prevención), vacunación del adulto mayor,
+con destino propio en la barra de navegación, debajo de Resumen (en el celular,
+quinto botón de la barra). Ninguna escala, puntaje, punto de corte ni interpretación cambia; el
+conversor y la Trayectoria no cambian. Las 48 fichas de escalas siguen siendo
+las mismas: la vacunación es una herramienta, no una escala.
+
+- Fuente: Consenso Colombiano de Vacunación en el Adulto 2026 de la Asociación
+  Colombiana de Medicina Interna (ACMI), Parte 1 (adulto general y adulto
+  mayor) y Parte 2 (adultos con condiciones crónicas), cotejadas con los PDF
+  oficiales. Cada recomendación cita la parte y la afirmación Delphi o la tabla
+  de la que sale. El contenido se cotejó además con el CDC, la OMS, la OPS y el
+  calendario de adultos de España 2026; donde difieren, se mantuvo el consenso
+  colombiano por decisión del autor.
+- Según la edad (60 a 74 o 75 años o más) y las condiciones marcadas, cada
+  vacuna (influenza, COVID-19, neumococo, herpes zóster, Td/Tdap, VSR,
+  hepatitis B y A, fiebre amarilla y dengue) sale como "Se recomienda", "Puede
+  considerarse", "Individualizar", "Contraindicada", "No indicada" o "Esquema
+  completo", con su esquema, sus motivos y su situación en el PAI.
+- Reglas de precedencia: con una condición crónica manda la Parte 2 para esa
+  condición (af. 4); entre condiciones, la recomendación más fuerte, con todos
+  los motivos; "Contraindicada" siempre gana. Las vacunas vivas (fiebre
+  amarilla y dengue) se contraindican solas con biológicos, quimioterapia,
+  inmunocompromiso moderado o grave o trasplante.
+- Criterios del autor, señalados como tales en la aplicación: fragilidad con
+  fenotipo de Fried de 3 o más o CFS de 6 o más; dependencia funcional con
+  Barthel de 60 o menos (de 65 a 95, individualizar); malnutrición con MNA-SF
+  de 7 o menos; en inmunosupresión (malnutrición, VIH o cáncer), la pauta de la
+  OMS para la COVID-19 ("al menos una dosis al año, preferiblemente dos
+  separadas seis meses"); y la definición del CDC de los factores de riesgo de
+  la diabetes para el VSR (complicaciones, insulina o iSGLT2).
+- Advertencia en cardiopatía: el consenso sugiere no revacunar contra el VSR,
+  directriz que puede cambiar según la evidencia (af. 17, 79 % de acuerdo).
+- El fenotipo de Fried, la CFS, el Barthel y el MNA-SF se toman del resumen de
+  la VGI cuando ya están registrados; si no, la sección los pide.
+- Neumococo: selector de la vacuna previa (ocho escenarios del consenso) que
+  da el paso siguiente con su intervalo, incluido el acortamiento a 8 semanas
+  en inmunocompromiso.
+- Columna del PAI con fecha de corte (esquema nacional de julio de 2026);
+  revisión anual en abril. Para el neumococo y la Td la aplicación no indica
+  gratuidad.
+- Lista de chequeo con el estado de cada vacuna (sin dato, aplicada, esquema
+  incompleto, indicada y pendiente, no indicada, contraindicada, rechazada),
+  texto para copiar y bloque propio en el resumen de la VGI. Se copian siempre
+  las recomendadas y las contraindicadas; las demás, solo si se marcó un estado.
+- Acerca de: acordeón con las fuentes de la vacunación y, en Derechos y
+  permisos, los tres orígenes del contenido (manual, desarrollo propio del
+  autor con asistencia de IA y consenso de la ACMI).
+- Ubicación: por decisión del autor, la función no está dentro de un eje sino
+  en la barra, para que se vea como función propia; en la biblioteca aparece
+  solo en los resultados de búsqueda ("vacuna", "influenza", "neumococo"...).
+  Ícono propio: una jeringa dibujada con el mismo trazo de los demás íconos de
+  la barra, a partir de una referencia aportada por el autor.
+- Archivos nuevos: vacunacion.js y vacunacion.css, y la prueba
+  verificacion/verificar-vacunacion.mjs, que comprueba los 20 casos aprobados
+  por el autor, los bordes de cada punto de corte, las reglas de precedencia, el
+  texto para la historia, el recorrido y la privacidad.
+
+## 2.17.0
+
+Navegación simplificada. Ninguna escala, puntaje, punto de corte ni
+interpretación cambia; el conversor y la Trayectoria no cambian. Solo cambia la
+capa de presentación (ui-v5.js y ui-v5.css).
+
+- Barra de cuatro destinos: Inicio, Escalas, Resumen y Trayectoria. Antes, en
+  el teléfono, la barra tenía siete botones con los nombres de los ejes
+  recortados. Escalas abre el último eje usado. En pantallas anchas la barra
+  lateral muestra debajo los cinco ejes con su nombre completo y su número de
+  instrumentos.
+- Inicio: buscador visible en el encabezado (al escribir, lleva a los
+  resultados de toda la biblioteca), favoritas y recientes, una ficha por eje
+  con sus grupos y su número de instrumentos, y el conversor de opioides como
+  herramienta. La rueda de los ejes se conserva, más pequeña. Se retiran las
+  cifras del encabezado, los módulos desplegables por eje y las tarjetas de
+  Resumen y Trayectoria, que ya están en la barra.
+- Biblioteca de cada eje: un solo título ("Escalas", con el nombre del eje);
+  en el teléfono, cambio de eje con botones que dicen el nombre; banda del
+  color del eje con su introducción; filtro por tipo de instrumento plegado
+  (abierto si hay un tipo elegido); grupos como encabezados que quedan visibles
+  al desplazarse. Se retiran el índice de grupos, el selector numerado 01 a 05
+  y las cifras repetidas de la banda. Las tarjetas muestran la descripción en
+  dos líneas.
+- Encabezado: se retira el botón de casa, porque Inicio está en la barra. En
+  Resumen, el rótulo "Los cuatro ejes" pasa a "Esta valoración", porque la
+  aplicación tiene cinco ejes.
+- No hay archivos nuevos: los cambios están en ui-v5.js y al final de
+  ui-v5.css. index.html solo cambia el número de versión y la entrada del
+  historial. Tema oscuro y movimiento reducido respetados.
+
+## 2.16.0
+
+Rediseño de la navegación y de las entradas. Ninguna escala, puntaje, punto de
+corte ni interpretación cambia; el conversor y la Trayectoria no cambian.
+
+- Inicio: rueda de los cinco ejes, con cada arco proporcional al número de
+  instrumentos del eje; cifras de escalas, ítems, ejes y herramientas que se
+  calculan de los datos de la aplicación; módulos por eje con sus grupos
+  numerados y desplegables, desde los que se abre cada escala; tarjetas de
+  Resumen VGI, conversor y Trayectoria. El rótulo del Inicio dice "VGI Digital:
+  Valoración Geriátrica Integral".
+- Biblioteca de cada eje: banda de entrada del color del eje con sus cifras,
+  filtros por tipo de instrumento (sumativas, algorítmicas, complementarias),
+  índice de grupos y tarjetas con número de ítems y máximo o tipo.
+- Trayectoria: entrada propia con la gráfica de basal, ingreso y alta de las
+  piezas de difusión (línea basal punteada, caída en coral, recuperación en
+  lima); las dos tarjetas de modo sustituyen a los botones Hospitalario y
+  Ambulatorio y llaman a la misma acción.
+- Fichas: rótulos de eje, ítems y tipo bajo el título y, en pantallas anchas,
+  un mapa de ítems que marca los respondidos y lleva a cada uno.
+- Atajo "/" para buscar.
+- Archivos nuevos: ui-v5.css y ui-v5.js. ui-v5.js sustituye solo las funciones
+  que pintan el Inicio, la biblioteca, las tarjetas y la navegación, y añade la
+  entrada de Trayectoria; lee SCALES, ORDER, EJES, EJE_INTRO, VGI y la
+  configuración de Trayectoria sin modificarlos. index.html solo añade las dos
+  líneas que los cargan, la entrada del historial y el número de versión.
+- El service worker precarga los dos archivos nuevos.
+- Tema oscuro automático y movimiento reducido respetados en todas las vistas
+  nuevas.
+
 ## 2.15.2
 
 Origen de las visitas en las estadísticas anónimas. Ninguna escala, puntaje,
