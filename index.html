@@ -60,9 +60,9 @@
   "url": "https://drcllano.github.io/vgi-herramienta-digital/",
   "identifier": "https://doi.org/10.17605/OSF.IO/KMX8H",
   "sameAs": ["https://doi.org/10.17605/OSF.IO/KMX8H", "https://osf.io/kmx8h/"],
-  "softwareVersion": "2.18.1",
+  "softwareVersion": "2.19.0",
   "datePublished": "2026-09-10",
-  "dateModified": "2026-11-27",
+  "dateModified": "2026-12-02",
   "inLanguage": "es",
   "applicationCategory": "HealthApplication",
   "operatingSystem": "Cualquier sistema con navegador web",
@@ -112,7 +112,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
   --ink:#16202E;
@@ -192,13 +192,13 @@ header.top{
   text-transform:uppercase;color:var(--eje);display:block;margin-bottom:1px;
 }
 .top h1{
-  font-family:'Fraunces',Georgia,serif;font-weight:600;font-size:21px;
+  font-family:var(--display);font-weight:800;font-size:21px;
   margin:0;line-height:1.1;letter-spacing:-.01em;flex:1;
 }
 .top .glyph{
   width:34px;height:34px;border-radius:50%;border:1px solid var(--line);
   background:var(--card);display:grid;place-items:center;flex:none;
-  font-family:'Fraunces',serif;font-size:15px;color:var(--ink-2);
+  font-family:var(--display);font-weight:700;font-size:15px;color:var(--ink-2);
 }
 .back{
   display:inline-flex;align-items:center;gap:6px;flex:none;
@@ -238,7 +238,7 @@ main{padding:20px 18px 8px 18px;max-width:640px;margin:0 auto;}
   font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.12em;
   text-transform:uppercase;color:var(--muted);
 }
-.card h2{font-family:'Fraunces',serif;font-weight:600;font-size:18.5px;margin:3px 0 3px;line-height:1.15;}
+.card h2{font-family:var(--display);font-weight:800;font-size:18.5px;margin:3px 0 3px;line-height:1.15;}
 .card p{margin:0;font-size:13.5px;color:var(--ink-2);line-height:1.4;}
 .card .meta{margin-top:9px;font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--muted);}
 .card .ejetag{
@@ -249,7 +249,7 @@ main{padding:20px 18px 8px 18px;max-width:640px;margin:0 auto;}
 
 /* ---------- Scale detail ---------- */
 .scale-head{margin-bottom:22px;}
-.scale-head h2{font-family:'Fraunces',serif;font-weight:600;font-size:26px;margin:2px 0 6px;line-height:1.1;letter-spacing:-.015em;}
+.scale-head h2{font-family:var(--display);font-weight:800;font-size:26px;margin:2px 0 6px;line-height:1.1;letter-spacing:-.015em;}
 .scale-head p{margin:0;font-size:14px;color:var(--ink-2);}
 .item{
   background:var(--card);border:1px solid var(--line);border-radius:14px;
@@ -326,7 +326,7 @@ main{padding:20px 18px 8px 18px;max-width:640px;margin:0 auto;}
 .result .band{height:6px;background:var(--eje);}
 .result .body{padding:22px 20px 20px;}
 .score{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;}
-.score .n{font-family:'Fraunces',serif;font-weight:700;font-size:62px;line-height:.9;letter-spacing:-.03em;color:var(--ink);}
+.score .n{font-family:var(--display);font-weight:800;font-size:62px;line-height:.9;letter-spacing:-.03em;color:var(--ink);}
 .score .n.sm{font-size:34px;line-height:1.05;}
 .score .d{font-family:'IBM Plex Mono',monospace;font-size:14px;color:var(--muted);}
 .verdict{
@@ -384,7 +384,7 @@ main{padding:20px 18px 8px 18px;max-width:640px;margin:0 auto;}
   box-shadow:var(--sombra);
 }
 .scorebar .lbl{font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;opacity:.6;}
-.scorebar .val{font-family:'Fraunces',serif;font-size:22px;font-weight:600;line-height:1;}
+.scorebar .val{font-family:var(--display);font-size:22px;font-weight:800;line-height:1;}
 .scorebar .val span{font-size:12px;font-family:'IBM Plex Mono',monospace;opacity:.6;}
 .scorebar .go{
   margin-left:auto;background:var(--bar-fg);color:var(--bar);border-radius:9px;padding:9px 15px;font-weight:600;font-size:14px;
@@ -420,7 +420,7 @@ nav.tabs button:nth-child(4)[aria-current="true"] .mark{background:var(--social)
 nav.tabs button:nth-child(5)[aria-current="true"] .mark{background:var(--paliativo);}
 
 /* ---------- About ---------- */
-.about h3{font-family:'Fraunces',serif;font-size:17px;font-weight:600;margin:22px 0 7px;}
+.about h3{font-family:var(--display);font-size:17px;font-weight:800;margin:22px 0 7px;}
 .about p{font-size:14px;color:var(--ink-2);line-height:1.55;margin:0 0 10px;}
 .about p{font-size:14px;color:var(--ink-2);line-height:1.55;margin:0 0 10px;}
 .about .cite{font-size:12.5px;color:var(--muted);line-height:1.5;padding-left:14px;border-left:2px solid var(--line);margin-bottom:11px;}
@@ -442,7 +442,7 @@ nav.tabs button:nth-child(5)[aria-current="true"] .mark{background:var(--paliati
 .about a:hover{color:var(--ink);border-bottom-color:var(--ink);}
 .about a:focus-visible{outline:2px solid var(--mental);outline-offset:2px;border-radius:3px;}
 .sig .orcid a{color:var(--muted);border-bottom-color:var(--line);}
-.sig .name{font-family:'Fraunces',serif;font-size:19px;font-weight:600;margin:4px 0 2px;}
+.sig .name{font-family:var(--display);font-size:19px;font-weight:800;margin:4px 0 2px;}
 .sig .role{font-size:13px;color:var(--muted);line-height:1.5;}
 .disclaimer{font-size:12.5px;color:var(--muted);line-height:1.5;margin-top:18px;}
 
@@ -505,7 +505,7 @@ nav.tabs button:nth-child(5)[aria-current="true"] .mark{background:var(--paliati
 /* ---------- Encabezado de eje con más presencia ---------- */
 .hero{margin:2px 0 20px;}
 .hero h2{
-  font-family:'Fraunces',serif;font-weight:600;font-size:32px;line-height:1.02;
+  font-family:var(--display);font-weight:800;font-size:32px;line-height:1.02;
   letter-spacing:-.025em;margin:0 0 8px;color:var(--ink);
 }
 .hero h2 em{font-style:normal;color:var(--eje);}
@@ -3059,7 +3059,7 @@ function renderTabs(){
   const n = Object.keys(VGI).length;
   const nPrev = renderTabs.n; renderTabs.n = n;
   const shortLabel = {clinico:'Clín.', funcional:'Func.', mental:'Mental', social:'Social', paliativo:'Paliat.'};
-  $('#tabs').innerHTML = '<div class="nav-brand"><img class="brand-logo-mark" src="icon-192.png" width="42" height="42" alt="" aria-hidden="true"><div><strong>VGI Digital</strong><small>Versión 2.18.1</small></div></div>'
+  $('#tabs').innerHTML = '<div class="nav-brand"><img class="brand-logo-mark" src="icon-192.png" width="42" height="42" alt="" aria-hidden="true"><div><strong>VGI Digital</strong><small>Versión 2.19.0</small></div></div>'
     + '<button class="tab-inicio" data-tab="inicio" aria-label="Inicio" style="--tab:var(--marca-agua)" '+(state.view==='home'?'aria-current="true"':'')+'>'
     + '<span class="mark"></span>'+tabIcon('inicio')+'<span class="tabtext"><span class="tab-full">Inicio</span><span class="tab-short">Inicio</span></span></button>'
     + '<div class="nav-label">Dominios de valoración</div>'
@@ -3621,7 +3621,7 @@ function renderAbout(){
 
   + '<h3>Cómo citar</h3>'
   + '<p>El identificador permanente de esta herramienta es un DOI, que resuelve al depósito en el Open Science Framework. Es el que debe citarse, no la dirección de la página.</p>'
-  + '<div class="cite">Llano Ceballos CC. VGI Digital: herramienta digital para la Valoración Geriátrica Integral (versión 2.18.1) [software]. Open Science Framework; 2026. DOI <a href="https://doi.org/10.17605/OSF.IO/KMX8H" target="_blank" rel="noopener noreferrer">10.17605/OSF.IO/KMX8H</a></div>'
+  + '<div class="cite">Llano Ceballos CC. VGI Digital: herramienta digital para la Valoración Geriátrica Integral (versión 2.19.0) [software]. Open Science Framework; 2026. DOI <a href="https://doi.org/10.17605/OSF.IO/KMX8H" target="_blank" rel="noopener noreferrer">10.17605/OSF.IO/KMX8H</a></div>'
   + '<p>Depósito: <a href="https://osf.io/kmx8h/" target="_blank" rel="noopener noreferrer">osf.io/kmx8h</a>. Código fuente: <a href="https://github.com/drcllano/vgi-herramienta-digital" target="_blank" rel="noopener noreferrer">github.com/drcllano/vgi-herramienta-digital</a>, donde el archivo CITATION.cff trae los metadatos de citación en formato legible por gestores bibliográficos.</p>'
 
   + '<h3>Comentarios y sugerencias</h3>'
@@ -3633,6 +3633,7 @@ function renderAbout(){
   + '<p>A la Unidad de Geriatría del Hospital Universitario San Ignacio, y en particular a los doctores Diego Andrés Chavarro Carvajal, Carlos Alberto Cano Gutiérrez y Rodrigo Alberto Heredia Ramírez, por su respaldo a esta herramienta y por el manual que le da su contenido.</p>'
 
   + '<details class="acc"><summary>Historial de versiones</summary>'
+  + '<div class="cite"><strong>2.19.0</strong> · Estética de las piezas de difusión, a petición del autor. Los títulos y las cifras pasan de Fraunces a Montserrat de peso 800, la misma letra de las piezas para redes, para homogeneizar las fuentes; una franja de marca de lima a aguamarina recorre el borde superior; las bandas del resultado son más gruesas y redondeadas, y el Inicio dice "Más que escalas, una valoración integral". Solo cambia la presentación: ninguna escala, puntaje, punto de corte ni interpretación cambia; el conversor, la Trayectoria y Vacunas no cambian.</div>'
   + '<div class="cite"><strong>2.18.1</strong> · Vacunas, rediseño a petición del autor. En lugar de una lista para llenar, la sección muestra primero, según la edad y el contexto del paciente, un menú desplegable con las vacunas indicadas, las que pueden considerarse según el caso y las contraindicadas, cada una con su esquema y su motivo. Después se registra, con un toque, si el paciente la tiene o no (el año o las dosis son opcionales; en el neumococo, cuál recibió), y el texto para copiar empieza por las vacunas aplicadas. Se retiran las menciones al PAI. Las reglas, los puntos de corte y las recomendaciones no cambian; ninguna escala, puntaje ni interpretación cambia.</div>'
   + '<div class="cite"><strong>2.18.0</strong> · Función nueva: Vacunas (promoción y prevención), con destino propio en la barra de navegación, debajo de Resumen. Según la edad (60 a 74 o 75 años o más) y las condiciones del paciente, indica qué vacunas se recomiendan, cuáles pueden considerarse, cuáles conviene individualizar y cuáles están contraindicadas, cada una con su esquema, el motivo, la afirmación del consenso de la que sale y su situación en el PAI. Fuente: Consenso Colombiano de Vacunación en el Adulto 2026 de la ACMI, Partes 1 y 2. La fragilidad, la dependencia y la malnutrición se toman del resumen de la VGI cuando ya están registradas. Lista de chequeo con el estado de cada vacuna, texto para copiar y bloque propio en el resumen de la VGI. Ninguna escala, puntaje, punto de corte ni interpretación cambia; el conversor y la Trayectoria no cambian.</div>'
   + '<div class="cite"><strong>2.17.0</strong> · Navegación simplificada. La barra tiene cuatro destinos (Inicio, Escalas, Resumen y Trayectoria); Escalas abre el último eje usado y, en pantallas anchas, la barra lateral muestra los cinco ejes con su nombre. Inicio con buscador, favoritas y recientes, una ficha por eje con sus grupos y el conversor de opioides. Biblioteca de cada eje con un solo título, cambio de eje por nombre en el teléfono, filtro por tipo plegado y grupos que quedan visibles al desplazarse; se retiran el índice de grupos, el selector numerado de ejes y las cifras repetidas. En Resumen, el rótulo "Los cuatro ejes" pasa a "Esta valoración". Ninguna escala, puntaje, punto de corte ni interpretación cambia; el conversor y la Trayectoria no cambian.</div>'
@@ -3683,7 +3684,7 @@ function renderAbout(){
   + '<div class="cite"><strong>1.0</strong> · Nueve escalas basadas en el manual de 2020.</div>'
   + '</details>'
 
-  + '<p class="disclaimer">Versión 2.18.1 · '+new Date().getFullYear()+'. Los derechos sobre el manual pertenecen a sus autores y a la Pontificia Universidad Javeriana, cuyos editores autorizaron su uso en esta herramienta. Uso exclusivamente educativo y de investigación, sin finalidad comercial; algunos instrumentos tienen titular de derechos propio (ver NOTICE.md). Código bajo licencia PolyForm Noncommercial 1.0.0.</p>'
+  + '<p class="disclaimer">Versión 2.19.0 · '+new Date().getFullYear()+'. Los derechos sobre el manual pertenecen a sus autores y a la Pontificia Universidad Javeriana, cuyos editores autorizaron su uso en esta herramienta. Uso exclusivamente educativo y de investigación, sin finalidad comercial; algunos instrumentos tienen titular de derechos propio (ver NOTICE.md). Código bajo licencia PolyForm Noncommercial 1.0.0.</p>'
   + '</div>';
 }
 

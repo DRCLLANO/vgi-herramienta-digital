@@ -96,7 +96,7 @@ renderHome = function(){
     '<section class="v5-hero v6-hero'+(dibuja?' anima':'')+'">'
     + '<div class="v5-hero-txt">'
     + '<span class="v5-eyebrow">VGI Digital: Valoración Geriátrica Integral</span>'
-    + '<h2>Cinco ejes,<br><em>una sola valoración.</em></h2>'
+    + '<h2>Más que escalas,<br><em>una valoración integral.</em></h2>'
     + '</div>'
     + '<div class="v5-hero-viz">'+ruedaHTML()+'</div>'
     + '<label class="v6-buscar">'+ICO.buscar

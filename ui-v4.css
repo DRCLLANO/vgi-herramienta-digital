@@ -5,7 +5,8 @@
  * los colores de los cinco ejes y los pictogramas de la CFS.
  *
  * Qué aporta:
- *  1. Fraunces como única voz de los títulos (tarjetas, fichas, resultado);
+ *  1. Una sola voz de los títulos (tarjetas, fichas, resultado): Montserrat
+ *     desde la 2.19.0 (antes Fraunces), definida en --display de ui-v5.css;
  *     IBM Plex Sans para la interfaz e IBM Plex Mono para los datos.
  *  2. Jerarquía de radios unificada: 12 (controles), 14 (tarjetas), 20 (resultado).
  *  3. Encabezado de eje editorial, sin caja decorada.
@@ -15,11 +16,11 @@
  */
 
 /* ---------- 1 · Tipografía: una sola voz de títulos ---------- */
-.top h1{font-family:'Fraunces',Georgia,serif;font-weight:600;letter-spacing:-.015em;}
-.card h2{font-family:'Fraunces',Georgia,serif;font-weight:600;font-size:19px;letter-spacing:-.012em;}
-.scale-head h2{font-family:'Fraunces',Georgia,serif;font-weight:600;letter-spacing:-.02em;}
-.score .n{font-family:'Fraunces',Georgia,serif;font-weight:700;letter-spacing:-.03em;}
-.scorebar .val{font-family:'Fraunces',Georgia,serif;}
+.top h1{font-family:var(--display);font-weight:800;letter-spacing:-.015em;}
+.card h2{font-family:var(--display);font-weight:800;font-size:19px;letter-spacing:-.012em;}
+.scale-head h2{font-family:var(--display);font-weight:800;letter-spacing:-.02em;}
+.score .n{font-family:var(--display);font-weight:800;letter-spacing:-.03em;}
+.scorebar .val{font-family:var(--display);}
 
 /* ---------- 2 · Radios y sombras coherentes ---------- */
 :root{
@@ -43,7 +44,7 @@
 #view .hero::after{content:none;}
 #view .hero::before{content:"";display:block;width:36px;height:4px;border-radius:2px;background:var(--eje);}
 #view .hero h2{
-  font-family:'Fraunces',Georgia,serif;font-weight:600;
+  font-family:var(--display);font-weight:800;
   font-size:clamp(28px,4.2vw,38px);line-height:1.05;letter-spacing:-.02em;
   margin:12px 0 8px;
 }
@@ -69,7 +70,7 @@
 body[data-view="home"]{--eje:var(--marca-verde);}
 .home-hero{margin:10px 0 20px;}
 .home-hero h2{
-  font-family:'Fraunces',Georgia,serif;font-weight:600;
+  font-family:var(--display);font-weight:800;
   font-size:clamp(30px,5vw,42px);line-height:1.04;letter-spacing:-.022em;
   margin:0 0 9px;color:var(--ink);
 }
@@ -103,7 +104,7 @@ body[data-view="home"]{--eje:var(--marca-verde);}
 .door:hover{transform:translateY(-1px);border-color:color-mix(in srgb,var(--eje) 32%,var(--line));box-shadow:0 10px 26px rgba(1,62,49,.11);}
 .door:active{transform:none;}
 .door-head{display:flex;align-items:baseline;gap:10px;}
-.door-eje{font-family:'Fraunces',Georgia,serif;font-weight:600;font-size:18px;letter-spacing:-.01em;color:var(--ink);}
+.door-eje{font-family:var(--display);font-weight:800;font-size:18px;letter-spacing:-.01em;color:var(--ink);}
 .door-n{
   margin-left:auto;flex:none;font-family:'IBM Plex Mono',monospace;font-size:11px;
   color:var(--eje);background:color-mix(in srgb,var(--eje) 10%,var(--card));

@@ -91,6 +91,10 @@ cambian y la lista de fallos sigue vacía.
 `resultado-2.18.1.json` corresponde a la 2.18.1 (rediseño de la sección de
 vacunación: menú de vacunas indicadas y registro de las que tiene); las 48
 fichas y los recuentos de escalas no cambian y la lista de fallos sigue vacía.
+`resultado-2.19.0.json` corresponde a la 2.19.0 (estética de las piezas de
+difusión: letra de los títulos, franja de marca y bandas del resultado; solo
+cambia la presentación); los recuentos no cambian y la lista de fallos sigue
+vacía.
 
 ## Prueba de la sección de vacunación
 
