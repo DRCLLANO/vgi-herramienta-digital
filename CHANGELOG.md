@@ -3,6 +3,24 @@
 Transcrito del historial que la propia aplicación muestra en su sección
 "Acerca de".
 
+## 2.19.0
+
+Estética de las piezas de difusión, a petición del autor. Solo cambia la
+presentación: ninguna escala, puntaje, punto de corte ni interpretación cambia;
+el conversor, la Trayectoria y Vacunas no cambian.
+
+- Tipografía: los títulos y las cifras pasan de Fraunces a Montserrat de peso
+  800, la misma letra de las piezas para redes, para homogeneizar las fuentes.
+  La familia de los títulos queda en una sola variable (--display, en
+  ui-v5.css). IBM Plex Sans (interfaz) e IBM Plex Mono (datos) no cambian.
+- Franja de marca de lima a aguamarina en el borde superior de la aplicación.
+- Bandas del resultado más gruesas, redondeadas y con más separación.
+- Inicio: la frase principal pasa de "Cinco ejes, una sola valoración" a "Más
+  que escalas, una valoración integral", sin cursiva; en el celular el título
+  se ajusta a 30 px.
+- Trayectoria: el título del encabezado se reduce para no tocar la gráfica con
+  la letra nueva.
+
 ## 2.18.1
 
 Vacunas, rediseño a petición del autor: de una lista para llenar a un menú de

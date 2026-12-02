@@ -83,7 +83,7 @@ header.top{align-items:center;min-height:76px;padding:calc(14px + env(safe-area-
 
 /* 2.10.9 · Legibilidad, jerarquía y secciones desplegables */
 .about details.acc{margin:22px 0 0;border:1px solid var(--line);border-radius:14px;background:white;}
-.about details.acc>summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 18px;font-family:'Fraunces',Georgia,serif;font-weight:600;font-size:17px;color:var(--ink);}
+.about details.acc>summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 18px;font-family:var(--display);font-weight:800;font-size:17px;color:var(--ink);}
 .about details.acc>summary::-webkit-details-marker{display:none;}
 .about details.acc>summary::after{content:"+";font-size:20px;line-height:1;color:var(--muted);}
 .about details.acc[open]>summary::after{content:"−";}
