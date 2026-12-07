@@ -18,7 +18,8 @@
 //  5) referencias: cada escala lleva su referencia bibliográfica;
 //  6) regresiones: comprobaciones concretas de incidentes y decisiones ya
 //     tomadas (clave de la GDS-15, versión 3.1 del NECPAL, 4AT completo,
-//     factores del conversor sin cambios y sin meperidina, historial).
+//     factores del conversor sin cambios y sin meperidina, historial y,
+//     desde la 2.19.1, la copia sin conexión del service worker).
 //
 // Si un cambio intencional altera LICENSE, NOTICE.md o un factor del
 // conversor, la huella se actualiza en el mismo cambio y se explica en el
@@ -26,8 +27,9 @@
 // El proceso termina con código 0 si todo se supera y con 1 si hay fallos.
 import { chromium } from 'playwright';
 import { createHash } from 'node:crypto';
-import { readFileSync, existsSync } from 'node:fs';
-import { resolve, join } from 'node:path';
+import { createServer } from 'node:http';
+import { readFileSync, existsSync, statSync } from 'node:fs';
+import { resolve, join, extname, sep } from 'node:path';
 
 const raiz = resolve(process.argv[2] || '.');
 const leer = f => readFileSync(join(raiz, f), 'utf8');
@@ -122,7 +124,68 @@ for (const [caso, query] of [['valida', '?utm_source=ACGG-web&utm_campaign=acgg'
   await p2.close();
 }
 await browser.close();
+const copia = out.copiaSinConexion = await probarCopiaSinConexion();
 out.fichas = app.ids.length;
+
+// 2.19.1: el service worker guardaba como copia sin conexión de la aplicación
+// la respuesta de cualquier página del sitio que se abriera, incluida una
+// dirección inexistente (404) o un archivo como manifest.json; sin conexión,
+// la aplicación mostraba esa página en lugar de la herramienta. El service
+// worker no funciona con file://, así que esta parte sirve el repositorio por
+// HTTP en la misma ruta que GitHub Pages, sin caché HTTP (para que solo cuente
+// la del service worker) y sin acceso a ningún otro servidor.
+async function probarCopiaSinConexion() {
+  const BASE = '/vgi-herramienta-digital/';
+  const tipos = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8',
+    '.json': 'application/json; charset=utf-8', '.png': 'image/png', '.webp': 'image/webp', '.md': 'text/markdown; charset=utf-8' };
+  const servidor = createServer((req, res) => {
+    const ruta = decodeURIComponent(new URL(req.url, 'http://local').pathname);
+    const f = ruta.startsWith(BASE) ? resolve(raiz, ruta.slice(BASE.length) || 'index.html') : null;
+    if (!f || !f.startsWith(raiz + sep) || !existsSync(f) || !statSync(f).isFile()) {
+      res.writeHead(404, { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store' });
+      return res.end('<!DOCTYPE html><title>404</title><p>Página de error 404 del servidor de prueba</p>');
+    }
+    res.writeHead(200, { 'Content-Type': tipos[extname(f)] || 'application/octet-stream', 'Cache-Control': 'no-store' });
+    res.end(readFileSync(f));
+  });
+  await new Promise(r => servidor.listen(0, '127.0.0.1', r));
+  const url = `http://127.0.0.1:${servidor.address().port}${BASE}`;
+  // Todo nombre de servidor distinto de 127.0.0.1 queda sin resolver: ni la
+  // página ni el service worker salen a la red (fuentes, analítica).
+  const nav = await chromium.launch({ ...(process.env.CHROMIUM ? { executablePath: process.env.CHROMIUM } : {}),
+    args: ['--host-resolver-rules=MAP * ~NOTFOUND , EXCLUDE 127.0.0.1'] });
+  const r = { url };
+  try {
+    const p = await nav.newPage();
+    const esApp = () => p.evaluate(async u => {
+      const m = await caches.match(u + 'index.html');
+      if (!m) return 'sin copia';
+      const t = await m.text();
+      return t.includes('"softwareVersion"') && t.includes('const SCALES') ? 'aplicación' : 'otra página: ' + t.slice(0, 60).replace(/\s+/g, ' ');
+    }, url);
+    await p.goto(url);
+    await p.waitForFunction(() => !!(navigator.serviceWorker && navigator.serviceWorker.controller), null, { timeout: 20000 });
+    r.alInstalar = await esApp();
+    const e404 = await p.goto(url + 'no-existe-' + Date.now());
+    r.estado404 = e404 ? e404.status() : null;
+    r.trasDireccionInexistente = await esApp();
+    await p.goto(url + 'manifest.json');
+    r.trasManifest = await esApp();
+    // Sin conexión: se apaga el servidor y se abre la aplicación.
+    servidor.closeAllConnections();
+    await new Promise(ok => servidor.close(ok));
+    try {
+      await p.goto(url);
+      r.sinConexion = await p.evaluate(() => typeof SCALES === 'object' && !!document.getElementById('view') ? 'abre la aplicación' : 'otra página: ' + document.body.innerText.slice(0, 60).replace(/\s+/g, ' '));
+    } catch (e) { r.sinConexion = 'no abre: ' + e.message.split('\n')[0]; }
+  } catch (e) {
+    r.error = e.message.split('\n')[0];
+  } finally {
+    await nav.close();
+    if (servidor.listening) { servidor.closeAllConnections(); servidor.close(); }
+  }
+  return r;
+}
 
 // 4) Inventario
 const dif = (a, b) => a.filter(x => !b.includes(x));
@@ -164,6 +227,16 @@ caso('Conversor: factores aprobados', cambios.length === 0, cambios.join('; '));
 caso('Conversor: sin meperidina', !app.opioides.some(o => /meperid|petid/i.test(o.id + ' ' + o.n)), 'la meperidina volvió al conversor');
 // Incidente 4 y recorrido: sin errores de JavaScript al cargar.
 caso('Carga sin errores de JavaScript', jsErrors.length === 0, jsErrors.join(' | '));
+// 2.19.1: abrir otra página del sitio no reemplaza la copia sin conexión.
+caso('Sin conexión: el service worker guarda la aplicación al instalarse', copia.alInstalar === 'aplicación',
+  `copia al instalarse: ${copia.alInstalar ?? copia.error}`);
+caso('Sin conexión: una dirección inexistente no reemplaza la copia de la aplicación',
+  copia.estado404 === 404 && copia.trasDireccionInexistente === 'aplicación',
+  `estado ${copia.estado404}; copia: ${copia.trasDireccionInexistente ?? copia.error}`);
+caso('Sin conexión: abrir manifest.json no reemplaza la copia de la aplicación', copia.trasManifest === 'aplicación',
+  `copia: ${copia.trasManifest ?? copia.error}`);
+caso('Sin conexión: la aplicación abre después de esas visitas', copia.sinConexion === 'abre la aplicación',
+  `${copia.sinConexion ?? copia.error}`);
 
 out.totalFallos = Object.values(fallos).reduce((a, l) => a + l.length, 0);
 out.aprobado = out.totalFallos === 0;

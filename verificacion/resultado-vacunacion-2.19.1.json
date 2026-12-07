@@ -1,0 +1,11 @@
+{
+  "archivo": "index.html",
+  "sha256": "e0c5253017b25809cde1e92de0ba5ef43717858a251c9759852893283d28b979",
+  "modulo": "875c3093b07e3d74aa9fb5e7b45b04ddaa49f3b4e53458f9206ffa23a78dcf10",
+  "version": "2.19.1",
+  "fecha": "2026-12-07T21:50:37.879Z",
+  "casos": 85,
+  "fallos": [],
+  "erroresJS": [],
+  "aprobado": true
+}

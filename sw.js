@@ -8,7 +8,7 @@
    Al cambiar de versión se cambia CACHE y se borran las cachés viejas.
    ======================================================================= */
 
-const CACHE = 'escalas-geriatria-v2.19.0';
+const CACHE = 'escalas-geriatria-v2.19.1';
 
 const PRECARGA = [
   './',
@@ -66,13 +66,20 @@ self.addEventListener('fetch', e=>{
   if(!propio && !fuentes) return;
 
   /* Navegación: red primero para recibir actualizaciones, con la copia en
-     caché como respaldo cuando no hay conexión. */
+     caché como respaldo cuando no hay conexión. Solo la página de la
+     aplicación, y solo si llegó bien, renueva esa copia (2.19.1): antes, abrir
+     una dirección inexistente o un archivo como manifest.json la reemplazaba,
+     y sin conexión se veía esa página en lugar de la herramienta. */
   if(req.mode === 'navigate'){
     e.respondWith((async ()=>{
       try{
         const red = await fetch(req);
-        const c = await caches.open(CACHE);
-        c.put('./index.html', red.clone());
+        const base = new URL('./', self.registration.scope).pathname;
+        const esApp = url.pathname === base || url.pathname === base + 'index.html';
+        if(esApp && red.ok){
+          const c = await caches.open(CACHE);
+          c.put('./index.html', red.clone());
+        }
         return red;
       }catch(err){
         const c = await caches.open(CACHE);
