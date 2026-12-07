@@ -8,7 +8,7 @@
    Al cambiar de versión se cambia CACHE y se borran las cachés viejas.
    ======================================================================= */
 
-const CACHE = 'escalas-geriatria-v2.19.1';
+const CACHE = 'escalas-geriatria-v2.20.0';
 
 const PRECARGA = [
   './',

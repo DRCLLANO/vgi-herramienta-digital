@@ -366,8 +366,10 @@ function trayGrafica(modo){
     + '<circle class="v5-tg-n" style="--d:0" cx="120" cy="140" r="18"/>'
     + '<circle class="v5-tg-n v5-tg-tenue" style="--d:1" cx="768" cy="60" r="16"/>'
     + '<circle class="v5-tg-n" style="--d:2" cx="768" cy="220" r="18"/>'
-    + '<text class="v5-tg-t" x="120" y="284" text-anchor="middle">Medición previa</text>'
-    + '<text class="v5-tg-t" x="768" y="284" text-anchor="middle">Medición actual</text>'
+    /* 2.20.0: rótulos alineados a los bordes para que, con letra grande, no
+       se salgan del dibujo por los lados. */
+    + '<text class="v5-tg-t" x="40" y="284" text-anchor="start">Medición previa</text>'
+    + '<text class="v5-tg-t" x="848" y="284" text-anchor="end">Medición actual</text>'
     + '</svg>';
 }
 

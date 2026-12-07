@@ -98,6 +98,55 @@ vacía.
 `resultado-2.19.1.json` corresponde a la 2.19.1 (corrección del funcionamiento
 sin conexión en `sw.js`; la aplicación no cambia); los recuentos no cambian y
 la lista de fallos sigue vacía.
+`resultado-2.20.0.json` corresponde a la 2.20.0 (legibilidad, espacio en
+pantalla y accesibilidad; solo cambia la presentación); los recuentos no
+cambian y la lista de fallos sigue vacía. Su prueba de interfaz está en
+`resultado-interfaz-2.20.0.json`.
+
+## Prueba de la interfaz
+
+Desde la 2.20.0, `verificar-interfaz.mjs` comprueba cómo se lee y se usa la
+aplicación en un celular (390 x 844, y 320 x 640 para los desbordes) y en
+escritorio (1366 x 900), en el tema claro y en el oscuro, sin acceso a red:
+
+```
+node verificacion/verificar-interfaz.mjs index.html > resultado-interfaz.json
+```
+
+Recorre el Inicio, una lista, una búsqueda, el Barthel con una respuesta, el
+CDR, el MNA, el resultado del Barthel y el del Zarit (preguntas largas), el
+conversor, el Resumen, la Trayectoria hospitalaria y la ambulatoria, Vacunas y
+Acerca de, y comprueba:
+
+1. **Letra mínima.** Todo texto visible mide 12 px o más; el de las gráficas
+   SVG se mide ya escalado en la pantalla.
+2. **Tamaño de texto.** "Muy grande" agranda todo el texto al menos un 15 %.
+3. **Botón "Aa".** Está en el encabezado de las pantallas de trabajo y, al
+   tocarlo, la letra crece.
+4. **Nombres accesibles.** Cada campo, menú y botón visible tiene un nombre
+   que leen los lectores de pantalla.
+5. **Contraste.** 4,5:1 el texto normal y 3:1 el grande, en los dos temas.
+6. **Letra monoespaciada** solo para cifras y rótulos: ningún párrafo de ocho
+   palabras o más.
+7. **Espacio en el celular.** Mientras se responde una escala, la barra de
+   puntaje reemplaza a la de navegación, y la navegación se ve en el resultado
+   y en escritorio.
+8. **Desbordes.** Con letra "muy grande" en 320 px, ninguna pantalla se
+   desplaza a lo ancho ni deja un botón o un campo cortado.
+9. **Barra de navegación.** Cada etiqueta cabe en su botón en 320, 360 y
+   390 px con los tres tamaños de texto.
+10. **Errores de JavaScript** durante la carga y el recorrido.
+
+Como corre sin red, usa la letra de reserva del sistema en lugar de
+Montserrat e IBM Plex, y los anchos dependen de ella. La 2.20.0 se comprobó
+con Inter, con DejaVu Sans (la letra de reserva de los servidores de GitHub)
+y, aparte, con las fuentes reales en 320, 360 y 390 px. Para la 2.20.0 se
+corrió además, una sola vez y fuera de `npm test`, sobre las 48 fichas abiertas
+y con su resultado, sin fallos. Corrida sobre la
+2.19.1, la prueba falla en 8 de sus 10 comprobaciones (657 textos de menos de
+12 px, 450 que no crecían con el tamaño de texto, 14 controles sin nombre,
+17 textos sin el contraste mínimo, entre otros), lo que confirma que detecta
+el diseño anterior.
 
 ## Prueba de la sección de vacunación
 

@@ -60,7 +60,7 @@
   "url": "https://drcllano.github.io/vgi-herramienta-digital/",
   "identifier": "https://doi.org/10.17605/OSF.IO/KMX8H",
   "sameAs": ["https://doi.org/10.17605/OSF.IO/KMX8H", "https://osf.io/kmx8h/"],
-  "softwareVersion": "2.19.1",
+  "softwareVersion": "2.20.0",
   "datePublished": "2026-09-10",
   "dateModified": "2026-12-07",
   "inLanguage": "es",
@@ -149,7 +149,7 @@ body{
   background:var(--paper);
   color:var(--ink);
   font-family:'IBM Plex Sans',-apple-system,BlinkMacSystemFont,system-ui,sans-serif;
-  font-size:16px;
+  font-size:1rem;
   line-height:1.45;
   -webkit-font-smoothing:antialiased;
   overscroll-behavior-y:none;
@@ -188,40 +188,40 @@ header.top{
   display:flex;align-items:flex-end;gap:12px;
 }
 .top .eyebrow{
-  font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.14em;
+  font-family:'IBM Plex Mono',monospace;font-size:.75rem;letter-spacing:.14em;
   text-transform:uppercase;color:var(--eje);display:block;margin-bottom:1px;
 }
 .top h1{
-  font-family:var(--display);font-weight:800;font-size:21px;
+  font-family:var(--display);font-weight:800;font-size:1.3125rem;
   margin:0;line-height:1.1;letter-spacing:-.01em;flex:1;
 }
 .top .glyph{
   width:34px;height:34px;border-radius:50%;border:1px solid var(--line);
   background:var(--card);display:grid;place-items:center;flex:none;
-  font-family:var(--display);font-weight:700;font-size:15px;color:var(--ink-2);
+  font-family:var(--display);font-weight:700;font-size:.9375rem;color:var(--ink-2);
 }
 .back{
   display:inline-flex;align-items:center;gap:6px;flex:none;
-  font-size:15px;color:var(--eje);font-weight:500;padding:4px 6px 4px 0;margin-bottom:2px;
+  font-size:.9375rem;color:var(--eje);font-weight:500;padding:4px 6px 4px 0;margin-bottom:2px;
 }
 .back svg{width:9px;height:15px;}
 
 main{padding:20px 18px 8px 18px;max-width:640px;margin:0 auto;}
 
 /* ---------- Scale list ---------- */
-.lede{color:var(--muted);font-size:14.5px;margin:0 0 16px;max-width:34em;}
+.lede{color:var(--muted);font-size:.90625rem;margin:0 0 16px;max-width:34em;}
 .search{
   display:flex;align-items:center;gap:9px;background:var(--card);
   border:1px solid var(--line);border-radius:11px;padding:0 13px;margin-bottom:18px;
 }
 .search svg{width:15px;height:15px;flex:none;color:var(--muted);}
 .search input{
-  flex:1;border:none;background:none;padding:12px 0;font-size:15px;color:var(--ink);outline:none;
+  flex:1;border:none;background:none;padding:12px 0;font-size:.9375rem;color:var(--ink);outline:none;
 }
 .search input::placeholder{color:var(--muted);}
-.search .clr{color:var(--muted);font-size:19px;line-height:1;padding:4px;}
+.search .clr{color:var(--muted);font-size:1.1875rem;line-height:1;padding:4px;}
 .grp{
-  font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;
+  font-family:'IBM Plex Mono',monospace;font-size:.75rem;letter-spacing:.14em;
   text-transform:uppercase;color:var(--muted);margin:20px 0 9px;
   display:flex;align-items:center;gap:9px;
 }
@@ -235,42 +235,42 @@ main{padding:20px 18px 8px 18px;max-width:640px;margin:0 auto;}
 .card:active{transform:scale(.985);}
 .card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--eje);}
 .card .dom{
-  font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.12em;
+  font-family:'IBM Plex Mono',monospace;font-size:.75rem;letter-spacing:.12em;
   text-transform:uppercase;color:var(--muted);
 }
-.card h2{font-family:var(--display);font-weight:800;font-size:18.5px;margin:3px 0 3px;line-height:1.15;}
-.card p{margin:0;font-size:13.5px;color:var(--ink-2);line-height:1.4;}
-.card .meta{margin-top:9px;font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--muted);}
+.card h2{font-family:var(--display);font-weight:800;font-size:1.15625rem;margin:3px 0 3px;line-height:1.15;}
+.card p{margin:0;font-size:.84375rem;color:var(--ink-2);line-height:1.4;}
+.card .meta{margin-top:9px;font-family:'IBM Plex Mono',monospace;font-size:.75rem;color:var(--muted);}
 .card .ejetag{
-  display:inline-block;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.1em;
+  display:inline-block;font-family:'IBM Plex Mono',monospace;font-size:.75rem;letter-spacing:.1em;
   text-transform:uppercase;padding:2px 7px;border-radius:999px;margin-left:7px;vertical-align:1px;
 }
-.empty{color:var(--muted);font-size:14px;padding:22px 2px;}
+.empty{color:var(--muted);font-size:.875rem;padding:22px 2px;}
 
 /* ---------- Scale detail ---------- */
 .scale-head{margin-bottom:22px;}
-.scale-head h2{font-family:var(--display);font-weight:800;font-size:26px;margin:2px 0 6px;line-height:1.1;letter-spacing:-.015em;}
-.scale-head p{margin:0;font-size:14px;color:var(--ink-2);}
+.scale-head h2{font-family:var(--display);font-weight:800;font-size:1.625rem;margin:2px 0 6px;line-height:1.1;letter-spacing:-.015em;}
+.scale-head p{margin:0;font-size:.875rem;color:var(--ink-2);}
 .item{
   background:var(--card);border:1px solid var(--line);border-radius:14px;
   padding:15px 16px 13px;margin-bottom:12px;
 }
 .item .num{
-  font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.1em;
+  font-family:'IBM Plex Mono',monospace;font-size:.75rem;letter-spacing:.1em;
   color:var(--eje);text-transform:uppercase;
 }
-.item .q{font-weight:600;font-size:15.5px;margin:3px 0 4px;line-height:1.32;}
-.item .hint{font-size:12.8px;color:var(--muted);margin:0 0 10px;line-height:1.4;}
+.item .q{font-weight:600;font-size:.96875rem;margin:3px 0 4px;line-height:1.32;}
+.item .hint{font-size:.8rem;color:var(--muted);margin:0 0 10px;line-height:1.4;}
 .item.pend{border-color:var(--eje);box-shadow:0 0 0 3px color-mix(in srgb, var(--eje) 13%, transparent);}
 .item .num .pin{
-  margin-left:8px;padding:1px 7px;border-radius:999px;font-size:9.5px;letter-spacing:.08em;
+  margin-left:8px;padding:1px 7px;border-radius:999px;font-size:.75rem;letter-spacing:.08em;
   background:color-mix(in srgb, var(--eje) 12%, var(--card));color:var(--eje);
 }
 .opts{display:flex;flex-direction:column;gap:7px;margin-top:10px;}
 .opt{
   display:flex;align-items:flex-start;gap:10px;width:100%;text-align:left;
   border:1px solid var(--line);border-radius:10px;padding:10px 12px;
-  font-size:14.5px;line-height:1.32;background:var(--field);transition:all .13s ease;
+  font-size:.90625rem;line-height:1.32;background:var(--field);transition:all .13s ease;
 }
 .opt .dot{
   width:17px;height:17px;border-radius:50%;border:1.5px solid var(--line-2);flex:none;margin-top:1px;
@@ -283,7 +283,7 @@ main{padding:20px 18px 8px 18px;max-width:640px;margin:0 auto;}
 .opt[aria-pressed="true"] .dot{border-color:var(--eje);background:var(--eje);}
 .opt[aria-pressed="true"] .dot::after{content:"";width:6px;height:6px;border-radius:50%;background:var(--sobre-eje);}
 .opt .val{
-  margin-left:auto;font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--muted);flex:none;padding-left:8px;
+  margin-left:auto;font-family:'IBM Plex Mono',monospace;font-size:.75rem;color:var(--muted);flex:none;padding-left:8px;
 }
 .opt[aria-pressed="true"] .val{color:var(--eje);}
 .opt .pic{flex:none;width:46px;height:46px;border-radius:11px;display:grid;place-items:center;margin:-3px 0;
@@ -292,21 +292,21 @@ main{padding:20px 18px 8px 18px;max-width:640px;margin:0 auto;}
 .opt[aria-pressed="true"] .pic{background:var(--marca-bosque,#013E31);color:var(--marca-lima,#74DD23);}
 .chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:10px;}
 .chip{
-  border:1px solid var(--line);border-radius:999px;padding:7px 13px;font-size:13.5px;background:var(--field);
+  border:1px solid var(--line);border-radius:999px;padding:7px 13px;font-size:.84375rem;background:var(--field);
   text-align:left;line-height:1.3;
 }
 .chip-ninguna{border-style:dashed;}
 .chip[aria-pressed="true"]{border-color:var(--eje);background:color-mix(in srgb, var(--eje) 10%, var(--card));font-weight:500;color:var(--eje);}
 .calc{display:flex;gap:10px;margin-top:12px;flex-wrap:wrap;}
 .field{flex:1;min-width:110px;}
-.field label{display:block;font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:4px;}
+.field label{display:block;font-family:'IBM Plex Mono',monospace;font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:4px;}
 .field input{
-  width:100%;border:1px solid var(--line);border-radius:9px;padding:10px 12px;font-size:16px;
+  width:100%;border:1px solid var(--line);border-radius:9px;padding:10px 12px;font-size:1rem;
   background:var(--field);color:var(--ink);
 }
 .field input:focus,.field select:focus{outline:2px solid var(--eje);outline-offset:1px;border-color:transparent;}
 .field select{
-  width:100%;border:1px solid var(--line);border-radius:9px;padding:10px 12px;font-size:16px;
+  width:100%;border:1px solid var(--line);border-radius:9px;padding:10px 12px;font-size:1rem;
   background:var(--field);color:var(--ink);appearance:none;-webkit-appearance:none;
   background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'><path d='M1 1l5 5 5-5' fill='none' stroke='%236B7885' stroke-width='1.8' stroke-linecap='round'/></svg>");
   background-repeat:no-repeat;background-position:right 12px center;background-size:11px;padding-right:32px;
@@ -314,7 +314,7 @@ main{padding:20px 18px 8px 18px;max-width:640px;margin:0 auto;}
 .result .detail strong{color:var(--ink);}
 .derived{
   margin-top:11px;padding:10px 12px;border-radius:9px;background:var(--tint-2);border:1px dashed var(--line);
-  font-family:'IBM Plex Mono',monospace;font-size:12.5px;color:var(--ink-2);line-height:1.5;
+  font-family:'IBM Plex Mono',monospace;font-size:.78125rem;color:var(--ink-2);line-height:1.5;
 }
 .derived strong{color:var(--eje);}
 
@@ -326,51 +326,51 @@ main{padding:20px 18px 8px 18px;max-width:640px;margin:0 auto;}
 .result .band{height:6px;background:var(--eje);}
 .result .body{padding:22px 20px 20px;}
 .score{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;}
-.score .n{font-family:var(--display);font-weight:800;font-size:62px;line-height:.9;letter-spacing:-.03em;color:var(--ink);}
-.score .n.sm{font-size:34px;line-height:1.05;}
-.score .d{font-family:'IBM Plex Mono',monospace;font-size:14px;color:var(--muted);}
+.score .n{font-family:var(--display);font-weight:800;font-size:3.875rem;line-height:.9;letter-spacing:-.03em;color:var(--ink);}
+.score .n.sm{font-size:2.125rem;line-height:1.05;}
+.score .d{font-family:'IBM Plex Mono',monospace;font-size:.875rem;color:var(--muted);}
 .verdict{
   display:inline-block;margin-top:16px;padding:7px 14px;border-radius:999px;
-  font-weight:600;font-size:15px;
+  font-weight:600;font-size:.9375rem;
 }
 .v-ok{background:color-mix(in srgb, var(--ok) 12%, var(--card));color:var(--ok);}
 .v-warn{background:color-mix(in srgb, var(--warn) 14%, var(--card));color:var(--warn);}
 .v-alert{background:color-mix(in srgb, var(--alert) 12%, var(--card));color:var(--alert);}
-.result .detail{margin:14px 0 0;font-size:14.5px;color:var(--ink-2);line-height:1.5;white-space:pre-line;}
+.result .detail{margin:14px 0 0;font-size:.90625rem;color:var(--ink-2);line-height:1.5;white-space:pre-line;}
 .result .sub{
   margin-top:14px;padding-top:14px;border-top:1px solid var(--line);
-  font-size:13px;color:var(--muted);line-height:1.5;
+  font-size:.8125rem;color:var(--muted);line-height:1.5;
 }
-.breakdown{margin-top:14px;font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--muted);}
+.breakdown{margin-top:14px;font-family:'IBM Plex Mono',monospace;font-size:.75rem;color:var(--muted);}
 .breakdown div{display:flex;justify-content:space-between;gap:12px;padding:3px 0;border-bottom:1px dotted var(--line);}
 .extmark{
-  display:inline-block;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.1em;
+  display:inline-block;font-family:'IBM Plex Mono',monospace;font-size:.75rem;letter-spacing:.1em;
   text-transform:uppercase;padding:2px 7px;border-radius:999px;margin-left:7px;vertical-align:1px;
   background:var(--tint);color:var(--muted);
 }
 .actions{display:flex;gap:10px;margin-bottom:10px;flex-wrap:wrap;}
 .actions .btn{min-width:130px;}
 .toast{
-  text-align:center;font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.06em;
+  text-align:center;font-family:'IBM Plex Mono',monospace;font-size:.75rem;letter-spacing:.06em;
   color:var(--ok);margin:0 0 16px;min-height:16px;
 }
 .toast.err{color:var(--alert);}
 .copybox{
   width:100%;border:1px solid var(--line);border-radius:11px;padding:12px;margin-bottom:16px;
-  font-family:'IBM Plex Mono',monospace;font-size:12px;line-height:1.5;color:var(--ink-2);
+  font-family:'IBM Plex Mono',monospace;font-size:.75rem;line-height:1.5;color:var(--ink-2);
   background:var(--card);resize:vertical;min-height:120px;
 }
 .btn{
-  flex:1;border-radius:11px;padding:13px;text-align:center;font-weight:600;font-size:15px;
+  flex:1;border-radius:11px;padding:13px;text-align:center;font-weight:600;font-size:.9375rem;
   border:1px solid var(--line);background:var(--card);
 }
 .btn-primary{background:var(--eje);color:var(--sobre-eje);border-color:var(--eje);}
 .ref{
-  font-size:12px;color:var(--muted);line-height:1.5;background:var(--tint);
+  font-size:.75rem;color:var(--muted);line-height:1.5;background:var(--tint);
   border-radius:12px;padding:13px 15px;margin-bottom:18px;
 }
 .ref b{color:var(--ink-2);font-weight:600;display:block;margin-bottom:3px;
-  font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;}
+  font-family:'IBM Plex Mono',monospace;font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;}
 
 /* ---------- Sticky score bar ---------- */
 .scorebar{
@@ -383,11 +383,11 @@ main{padding:20px 18px 8px 18px;max-width:640px;margin:0 auto;}
   padding:11px 14px;display:flex;align-items:center;gap:12px;
   box-shadow:var(--sombra);
 }
-.scorebar .lbl{font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;opacity:.6;}
-.scorebar .val{font-family:var(--display);font-size:22px;font-weight:800;line-height:1;}
-.scorebar .val span{font-size:12px;font-family:'IBM Plex Mono',monospace;opacity:.6;}
+.scorebar .lbl{font-family:'IBM Plex Mono',monospace;font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;opacity:.6;}
+.scorebar .val{font-family:var(--display);font-size:1.375rem;font-weight:800;line-height:1;}
+.scorebar .val span{font-size:.75rem;font-family:'IBM Plex Mono',monospace;opacity:.6;}
 .scorebar .go{
-  margin-left:auto;background:var(--bar-fg);color:var(--bar);border-radius:9px;padding:9px 15px;font-weight:600;font-size:14px;
+  margin-left:auto;background:var(--bar-fg);color:var(--bar);border-radius:9px;padding:9px 15px;font-weight:600;font-size:.875rem;
 }
 .scorebar .go[disabled]{opacity:.35;}
 
@@ -403,7 +403,7 @@ nav.tabs{
 }
 nav.tabs button{
   flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;gap:3px;
-  font-size:9.5px;letter-spacing:-.01em;color:var(--muted);padding:2px 1px;font-weight:500;
+  font-size:.75rem;letter-spacing:-.01em;color:var(--muted);padding:2px 1px;font-weight:500;
   white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
 }
 nav.tabs button .mark{width:18px;}
@@ -420,10 +420,10 @@ nav.tabs button:nth-child(4)[aria-current="true"] .mark{background:var(--social)
 nav.tabs button:nth-child(5)[aria-current="true"] .mark{background:var(--paliativo);}
 
 /* ---------- About ---------- */
-.about h3{font-family:var(--display);font-size:17px;font-weight:800;margin:22px 0 7px;}
-.about p{font-size:14px;color:var(--ink-2);line-height:1.55;margin:0 0 10px;}
-.about p{font-size:14px;color:var(--ink-2);line-height:1.55;margin:0 0 10px;}
-.about .cite{font-size:12.5px;color:var(--muted);line-height:1.5;padding-left:14px;border-left:2px solid var(--line);margin-bottom:11px;}
+.about h3{font-family:var(--display);font-size:1.0625rem;font-weight:800;margin:22px 0 7px;}
+.about p{font-size:.875rem;color:var(--ink-2);line-height:1.55;margin:0 0 10px;}
+.about p{font-size:.875rem;color:var(--ink-2);line-height:1.55;margin:0 0 10px;}
+.about .cite{font-size:.78125rem;color:var(--muted);line-height:1.5;padding-left:14px;border-left:2px solid var(--line);margin-bottom:11px;}
 .about .lede{max-width:none;}
 .sig{  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-top:24px;
 }
@@ -436,22 +436,22 @@ nav.tabs button:nth-child(5)[aria-current="true"] .mark{background:var(--paliati
 .sig .cab > div{min-width:0;}
 .sig .cab .name{margin:0 0 2px;}
 .sig .orcid{
-  font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--muted);letter-spacing:.02em;
+  font-family:'IBM Plex Mono',monospace;font-size:.75rem;color:var(--muted);letter-spacing:.02em;
 }
 .about a{color:var(--ink-2);text-decoration:none;border-bottom:1px solid var(--line-2);}
 .about a:hover{color:var(--ink);border-bottom-color:var(--ink);}
 .about a:focus-visible{outline:2px solid var(--mental);outline-offset:2px;border-radius:3px;}
 .sig .orcid a{color:var(--muted);border-bottom-color:var(--line);}
-.sig .name{font-family:var(--display);font-size:19px;font-weight:800;margin:4px 0 2px;}
-.sig .role{font-size:13px;color:var(--muted);line-height:1.5;}
-.disclaimer{font-size:12.5px;color:var(--muted);line-height:1.5;margin-top:18px;}
+.sig .name{font-family:var(--display);font-size:1.1875rem;font-weight:800;margin:4px 0 2px;}
+.sig .role{font-size:.8125rem;color:var(--muted);line-height:1.5;}
+.disclaimer{font-size:.78125rem;color:var(--muted);line-height:1.5;margin-top:18px;}
 
 /* ---------- Criterios que operativizan un ítem ---------- */
 .crits{margin:2px 0 12px;border:1px solid var(--line);border-radius:11px;overflow:hidden;background:var(--tint-2);}
 .crits > div{border-top:1px solid var(--line);}
 .crits > div:first-child{border-top:none;}
 .crits summary{
-  cursor:pointer;list-style:none;padding:11px 13px;font-size:13.5px;font-weight:600;
+  cursor:pointer;list-style:none;padding:11px 13px;font-size:.84375rem;font-weight:600;
   color:var(--ink-2);display:flex;align-items:center;gap:9px;line-height:1.3;
 }
 .crits summary::-webkit-details-marker{display:none;}
@@ -461,9 +461,9 @@ nav.tabs button:nth-child(5)[aria-current="true"] .mark{background:var(--paliati
   transition:transform .18s ease;
 }
 .crits details[open] summary::before{transform:rotate(45deg);}
-.crits .cd{padding:0 13px 13px 31px;font-size:13px;line-height:1.5;color:var(--ink-2);}
+.crits .cd{padding:0 13px 13px 31px;font-size:.8125rem;line-height:1.5;color:var(--ink-2);}
 .crits .ch{
-  padding:9px 13px;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.12em;
+  padding:9px 13px;font-family:'IBM Plex Mono',monospace;font-size:.75rem;letter-spacing:.12em;
   text-transform:uppercase;color:var(--muted);background:var(--tint);
 }
 
@@ -476,7 +476,7 @@ nav.tabs button:nth-child(5)[aria-current="true"] .mark{background:var(--paliati
 .fmark{position:relative;height:32px;}
 .fmark .fval{
   position:absolute;bottom:9px;left:calc(var(--p) * 1%);transform:translateX(calc(var(--p) * -1%));
-  font-family:'IBM Plex Mono',monospace;font-size:12.5px;font-weight:500;line-height:1.2;
+  font-family:'IBM Plex Mono',monospace;font-size:.78125rem;font-weight:500;line-height:1.2;
   background:var(--bar);color:var(--bar-fg);border-radius:6px;padding:3px 8px;white-space:nowrap;
 }
 .fmark .fptr{
@@ -490,11 +490,11 @@ nav.tabs button:nth-child(5)[aria-current="true"] .mark{background:var(--paliati
 .fleg{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:2px;max-width:40em;}
 .fleg li{
   display:grid;grid-template-columns:10px minmax(6.2em,max-content) minmax(0,1fr);align-items:baseline;
-  column-gap:10px;padding:5px 8px;border-radius:8px;font-size:13px;line-height:1.35;color:var(--muted);
+  column-gap:10px;padding:5px 8px;border-radius:8px;font-size:.8125rem;line-height:1.35;color:var(--muted);
 }
 .fleg li i{width:10px;height:10px;border-radius:3px;align-self:center;}
 .fleg li b{
-  font-family:'IBM Plex Mono',monospace;font-size:12px;font-weight:500;white-space:nowrap;
+  font-family:'IBM Plex Mono',monospace;font-size:.75rem;font-weight:500;white-space:nowrap;
   font-variant-numeric:tabular-nums;color:var(--ink-2);
 }
 .fleg li span{overflow-wrap:anywhere;}
@@ -505,14 +505,14 @@ nav.tabs button:nth-child(5)[aria-current="true"] .mark{background:var(--paliati
 /* ---------- Encabezado de eje con más presencia ---------- */
 .hero{margin:2px 0 20px;}
 .hero h2{
-  font-family:var(--display);font-weight:800;font-size:32px;line-height:1.02;
+  font-family:var(--display);font-weight:800;font-size:2rem;line-height:1.02;
   letter-spacing:-.025em;margin:0 0 8px;color:var(--ink);
 }
 .hero h2 em{font-style:normal;color:var(--eje);}
-.hero p{color:var(--muted);font-size:14.5px;margin:0;max-width:34em;line-height:1.5;}
+.hero p{color:var(--muted);font-size:.90625rem;margin:0;max-width:34em;line-height:1.5;}
 .hero .cnt{
   display:inline-flex;align-items:center;gap:7px;margin-top:12px;
-  font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.1em;
+  font-family:'IBM Plex Mono',monospace;font-size:.75rem;letter-spacing:.1em;
   text-transform:uppercase;color:var(--eje);
 }
 .hero .cnt::before{content:"";width:22px;height:3px;border-radius:2px;background:var(--eje);}
@@ -521,18 +521,18 @@ nav.tabs button:nth-child(5)[aria-current="true"] .mark{background:var(--paliati
 /* ---------- Acceso rápido: favoritas y recientes ---------- */
 .quick{margin-bottom:18px;}
 .quick .qh{
-  font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;
+  font-family:'IBM Plex Mono',monospace;font-size:.75rem;letter-spacing:.14em;
   text-transform:uppercase;color:var(--muted);margin-bottom:9px;
 }
 .qrow{display:flex;flex-wrap:wrap;gap:7px;}
 .qchip{
   display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);border-radius:999px;
-  padding:8px 14px;font-size:13.5px;background:var(--card);line-height:1.2;
+  padding:8px 14px;font-size:.84375rem;background:var(--card);line-height:1.2;
 }
 .qchip .qd{width:7px;height:7px;border-radius:50%;flex:none;}
 .domchips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:18px;}
 .domchip{
-  border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:12.5px;
+  border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:.78125rem;
   background:var(--card);color:var(--ink-2);
 }
 .domchip[aria-pressed="true"]{border-color:var(--eje);background:color-mix(in srgb, var(--eje) 10%, var(--card));color:var(--eje);font-weight:500;}
@@ -552,20 +552,20 @@ nav.tabs button:nth-child(5)[aria-current="true"] .mark{background:var(--paliati
   padding:16px 17px;margin-bottom:18px;
 }
 .ficha .fh{
-  font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.12em;
+  font-family:'IBM Plex Mono',monospace;font-size:.75rem;letter-spacing:.12em;
   text-transform:uppercase;color:var(--eje);margin-bottom:9px;
 }
 .ficha .fr{
   display:flex;gap:14px;padding:6px 0;border-bottom:1px dotted var(--line);
-  font-size:13px;line-height:1.45;
+  font-size:.8125rem;line-height:1.45;
 }
 .ficha .fr span:first-child{
   flex:0 0 34%;color:var(--muted);
-  font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.05em;
+  font-family:'IBM Plex Mono',monospace;font-size:.75rem;letter-spacing:.05em;
   text-transform:uppercase;padding-top:2px;
 }
 .ficha .fr span:last-child{flex:1;color:var(--ink-2);}
-.ficha .fcita{font-size:12.5px;color:var(--muted);line-height:1.55;}
+.ficha .fcita{font-size:.78125rem;color:var(--muted);line-height:1.55;}
 .ficha .btn{width:100%;}
 
 /* ---------- Valoración geriátrica integral ---------- */
@@ -574,29 +574,26 @@ nav.tabs button:nth-child(5)[aria-current="true"] .mark{background:var(--paliati
   padding:13px 15px;margin-bottom:9px;position:relative;overflow:hidden;
 }
 .vgi-item::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;}
-.vgi-item .vt{font-weight:600;font-size:15px;line-height:1.25;}
+.vgi-item .vt{font-weight:600;font-size:.9375rem;line-height:1.25;}
 .vgi-item .vv{
-  font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--muted);margin-top:3px;
+  font-family:'IBM Plex Mono',monospace;font-size:.75rem;color:var(--muted);margin-top:3px;
 }
-.vgi-item .vi{font-size:13.5px;color:var(--ink-2);margin-top:4px;line-height:1.4;}
+.vgi-item .vi{font-size:.84375rem;color:var(--ink-2);margin-top:4px;line-height:1.4;}
 .vgi-item .vx{
   position:absolute;right:9px;top:9px;width:26px;height:26px;border-radius:50%;
-  display:grid;place-items:center;color:var(--muted);font-size:17px;line-height:1;
+  display:grid;place-items:center;color:var(--muted);font-size:1.0625rem;line-height:1;
 }
 .vacio{
   background:var(--card);border:1px dashed var(--line);border-radius:14px;
-  padding:22px 18px;text-align:center;color:var(--muted);font-size:14px;line-height:1.55;
+  padding:22px 18px;text-align:center;color:var(--muted);font-size:.875rem;line-height:1.55;
 }
 nav.tabs button:nth-child(6)[aria-current="true"] .mark{background:var(--ink);}
 
 /* ---------- Tamaño de texto ---------- */
-body.tg1{font-size:17px;}
-body.tg1 .opt,body.tg1 .item .q,body.tg1 .result .detail,body.tg1 .card p,body.tg1 .about p{font-size:16px;}
-body.tg1 .item .hint,body.tg1 .ref,body.tg1 .result .sub{font-size:14px;}
-body.tg2{font-size:19px;}
-body.tg2 .opt,body.tg2 .item .q,body.tg2 .result .detail,body.tg2 .card p,body.tg2 .about p{font-size:17.5px;}
-body.tg2 .item .hint,body.tg2 .ref,body.tg2 .result .sub{font-size:15.5px;}
-body.tg2 .card h2{font-size:20px;}
+/* 2.20.0: el tamaño de texto cambia el tamaño raíz; como todas las letras
+   van en rem, se agranda todo el texto, no solo preguntas y opciones. */
+html.tg1{font-size:110%;}
+html.tg2{font-size:120%;}
 .sizer{display:flex;gap:8px;margin:10px 0 4px;}
 .sizer button{
   flex:1;border:1px solid var(--line);border-radius:10px;padding:11px;background:var(--card);
@@ -624,66 +621,66 @@ body.tg2 .card h2{font-size:20px;}
 .tr-seg .opt{flex:1;justify-content:center;text-align:center;font-weight:600;min-height:46px;}
 .tr-seg .opt[aria-pressed="true"]{background:var(--ink);color:var(--card);border-color:var(--ink);}
 .tr-llenar{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 4px;}
-.tr-llenar .btn{flex:1 1 140px;font-size:12.5px;padding:8px 10px;min-height:38px;}
+.tr-llenar .btn{flex:1 1 140px;font-size:.78125rem;padding:8px 10px;min-height:38px;}
 .tr-act{padding:12px 0;border-top:1px solid var(--line);}
 .tr-act:first-of-type{border-top:0;}
-.tr-act-n{font-weight:600;font-size:14.5px;margin-bottom:6px;}
+.tr-act-n{font-weight:600;font-size:.90625rem;margin-bottom:6px;}
 .tr-act-s{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;}
 .tr-mini{display:flex;flex-direction:column;gap:3px;min-width:0;}
-.tr-mini span{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);}
+.tr-mini span{font-family:'IBM Plex Mono',monospace;font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);}
 .tr-mini select,.tr-proto-sel{width:100%;min-width:0;min-height:42px;border-radius:10px;border:1px solid var(--line-2);
-  background:var(--field,var(--card));color:var(--ink);font:inherit;font-size:13px;padding:0 6px;text-overflow:ellipsis;}
+  background:var(--field,var(--card));color:var(--ink);font:inherit;font-size:.8125rem;padding:0 6px;text-overflow:ellipsis;}
 .tr-cfs{margin-top:8px;}
 .tr-tot{display:flex;justify-content:space-between;gap:8px;margin-top:12px;padding-top:10px;border-top:1px solid var(--line);
-  font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--muted);}
-.tr-tot strong{color:var(--ink);font-size:15px;}
+  font-family:'IBM Plex Mono',monospace;font-size:.75rem;color:var(--muted);}
+.tr-tot strong{color:var(--ink);font-size:.9375rem;}
 .tr-res{margin-top:6px;}
 .tr-res .band{background:var(--marca-verde,var(--ok));}
-.tr-eb{font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+.tr-eb{font-family:'IBM Plex Mono',monospace;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
 .tr-res .verdict{display:inline-block;margin:8px 0 6px;font-weight:600;}
 .v-neutro{background:color-mix(in srgb,var(--muted) 14%,var(--card));color:var(--ink);}
 .tr-graf{width:100%;max-width:440px;display:block;margin:8px auto 4px;overflow:visible;}
-.tr-graf .tr-ax{font-family:'IBM Plex Mono',monospace;font-size:9.5px;fill:var(--muted);}
-.tr-graf .tr-val{font-family:'IBM Plex Mono',monospace;font-size:12px;font-weight:600;fill:var(--ink);}
-.tr-graf .tr-lab{font-size:11.5px;fill:var(--ink-2);}
+.tr-graf .tr-ax{font-family:'IBM Plex Mono',monospace;font-size:.8125rem;fill:var(--muted);}
+.tr-graf .tr-val{font-family:'IBM Plex Mono',monospace;font-size:.8125rem;font-weight:600;fill:var(--ink);}
+.tr-graf .tr-lab{font-size:.8125rem;fill:var(--ink-2);}
 .tr-linea{stroke-dasharray:400;stroke-dashoffset:0;animation:trTraza .9s ease-out both;}
 @keyframes trTraza{from{stroke-dashoffset:400}to{stroke-dashoffset:0}}
 @media (prefers-reduced-motion:reduce){.tr-linea{animation:none}}
 .tr-deltas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:10px 0;}
 .tr-deltas div{border:1px solid var(--line);border-radius:12px;padding:8px;display:flex;flex-direction:column;gap:2px;min-width:0;}
-.tr-deltas span{font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);}
-.tr-deltas strong{font-family:'IBM Plex Mono',monospace;font-size:18px;}
-.tr-deltas em{font-style:normal;font-size:11.5px;line-height:1.3;color:var(--ink-2);}
-.tr-ley{font-size:11.5px;color:var(--muted);text-align:center;margin:0 0 6px;}
-.tr-li{font-size:13.5px;margin:6px 0;line-height:1.45;}
+.tr-deltas span{font-family:'IBM Plex Mono',monospace;font-size:.75rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);}
+.tr-deltas strong{font-family:'IBM Plex Mono',monospace;font-size:1.125rem;}
+.tr-deltas em{font-style:normal;font-size:.75rem;line-height:1.3;color:var(--ink-2);}
+.tr-ley{font-size:.75rem;color:var(--muted);text-align:center;margin:0 0 6px;}
+.tr-li{font-size:.84375rem;margin:6px 0;line-height:1.45;}
 .tr-li b{font-weight:600;}
 .tr-cfs-r{margin-top:12px;}
 .tr-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px;}
 .tr-chip{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line-2);background:var(--card);color:var(--ink);
-  border-radius:999px;padding:7px 12px;font:inherit;font-size:13px;cursor:pointer;min-height:38px;}
+  border-radius:999px;padding:7px 12px;font:inherit;font-size:.8125rem;cursor:pointer;min-height:38px;}
 .tr-chip .qd{width:8px;height:8px;border-radius:50%;}
 .tr-chip[aria-pressed="true"]{background:var(--ink);color:var(--card);border-color:var(--ink);}
 .tr-amb .num{color:var(--eje);}
 .tr-amb input[type=text],.item input[type=date]{width:100%;}
 .tr-amb-r{margin-top:12px;}
-.tr-amb-v{font-size:14px;margin-top:8px;display:flex;flex-wrap:wrap;align-items:center;gap:8px;}
-.tr-amb-v .verdict{font-size:12.5px;padding:4px 10px;}
+.tr-amb-v{font-size:.875rem;margin-top:8px;display:flex;flex-wrap:wrap;align-items:center;gap:8px;}
+.tr-amb-v .verdict{font-size:.78125rem;padding:4px 10px;}
 .tr-bar{position:relative;height:30px;margin:6px 6px 0;}
 .tr-bar::before{content:"";position:absolute;left:0;right:0;top:9px;height:6px;border-radius:6px;background:var(--line);}
 .tr-bar-r{position:absolute;top:9px;height:6px;border-radius:6px;transition:left .4s,width .4s;}
 .tr-pt{position:absolute;top:5px;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:var(--card);border:2.5px solid var(--muted);transition:left .4s;}
 .tr-pt-b{border-width:3px;}
-.tr-min,.tr-max{position:absolute;top:19px;font-family:'IBM Plex Mono',monospace;font-size:9.5px;color:var(--muted);}
+.tr-min,.tr-max{position:absolute;top:19px;font-family:'IBM Plex Mono',monospace;font-size:.75rem;color:var(--muted);}
 .tr-min{left:0}.tr-max{right:0}
 .tr-pend{border:2px solid var(--marca-verde,var(--ok));border-radius:16px;padding:14px;margin:0 0 16px;background:color-mix(in srgb,var(--marca-verde,var(--ok)) 7%,var(--card));}
-.tr-pend-t{font-weight:600;font-size:15px;}
-.tr-pend-v{margin:4px 0 10px;font-size:14px;color:var(--ink-2);}
+.tr-pend-t{font-weight:600;font-size:.9375rem;}
+.tr-pend-v{margin:4px 0 10px;font-size:.875rem;color:var(--ink-2);}
 .tr-pend-b{display:flex;flex-wrap:wrap;gap:6px;}
 .tr-pend-b .btn{flex:1 1 120px;}
 .tr-desc{opacity:.75;}
 .tr-umb{margin:14px 0;border:1px solid var(--line);border-radius:14px;padding:10px 14px;background:var(--card);}
-.tr-umb summary{cursor:pointer;font-weight:600;font-size:14px;}
-.tr-umb-r{font-size:12.5px;line-height:1.45;padding:8px 0;border-top:1px solid var(--line);}
+.tr-umb summary{cursor:pointer;font-weight:600;font-size:.875rem;}
+.tr-umb-r{font-size:.78125rem;line-height:1.45;padding:8px 0;border-top:1px solid var(--line);}
 .tr-umb-r:first-of-type{border-top:0;}
 .tr-umb-r span{color:var(--muted);}
 .door-tray .door-ico{color:var(--marca-verde,var(--ok));}
@@ -692,7 +689,7 @@ body.tg2 .card h2{font-size:20px;}
   .tr-deltas div{flex-direction:row;flex-wrap:wrap;align-items:baseline;column-gap:10px;}
 }
 body[data-view="tray"] main{max-width:920px;}
-@media (max-width:959.98px){nav.tabs{grid-template-columns:repeat(7,minmax(0,1fr));}nav.tabs button{font-size:10.5px;}}
+@media (max-width:959.98px){nav.tabs{grid-template-columns:repeat(7,minmax(0,1fr));}nav.tabs button{font-size:.75rem;}}
 </style>
 <!-- Estadísticas anónimas de uso (GoatCounter, desde la 2.10.11): sin cookies ni datos personales. Nunca se envían respuestas ni resultados de las escalas. -->
 <script data-goatcounter="https://vgidigitalco.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
@@ -705,6 +702,7 @@ body[data-view="tray"] main{max-width:920px;}
   <main id="view"></main>
 </div>
 <div id="scorebar" aria-live="polite"></div>
+<div id="aviso-tamano" class="aviso-tamano" role="status" aria-live="polite"></div>
 <nav class="tabs" id="tabs"></nav>
 
 <script>
@@ -2979,7 +2977,7 @@ function render(){
 }
 
 function renderBase(){
-  setEjeColor(state.view==='vgi' ? 'ink' : (state.view==='home'||state.view==='tray') ? 'marca-verde' : state.eje);
+  setEjeColor(state.view==='vgi' ? 'ink' : (state.view==='home'||state.view==='tray') ? 'marca-verde-tx' : state.eje);
   document.body.dataset.view = state.view;
   document.body.dataset.eje = state.view==='vgi' ? 'vgi' : state.view==='home' ? 'home' : state.view==='tray' ? 'tray' : state.eje;
   renderTop(); renderTabs();
@@ -3014,27 +3012,28 @@ function renderTop(){
     t.innerHTML = '<div style="flex:1">'
       + '<span class="eyebrow">'+esc(e.largo || ('Eje '+e.label))+'</span>'
       + '<h1>Biblioteca de instrumentos</h1></div>'
-      + homeBtn
+      + homeBtn + botonTamano()
       + '<button class="glyph" data-act="about" aria-label="Acerca de esta aplicación">i</button>';
   } else if(state.view==='about'){
     t.innerHTML = '<button class="back" data-act="back"><svg viewBox="0 0 9 15" fill="none"><path d="M8 1L1.5 7.5L8 14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Volver</button>'
-      + '<div style="flex:1"><h1 style="font-size:19px">Acerca de</h1></div>';
+      + '<div style="flex:1"><h1 style="font-size:1.1875rem">Acerca de</h1></div>';
   } else if(state.view==='vgi'){
     t.innerHTML = '<div style="flex:1">'
       + '<span class="eyebrow" style="color:var(--ink-2)">Los cuatro ejes</span>'
       + '<h1>Resumen multidimensional</h1></div>'
-      + homeBtn
+      + homeBtn + botonTamano()
       + '<button class="glyph" data-act="about" aria-label="Acerca de esta aplicación">i</button>';
   } else if(state.view==='tray'){
     t.innerHTML = '<div style="flex:1">'
       + '<span class="eyebrow" style="color:var(--ink-2)">Seguimiento en el tiempo</span>'
       + '<h1>Trayectoria</h1></div>'
-      + homeBtn
+      + homeBtn + botonTamano()
       + '<button class="glyph" data-act="about" aria-label="Acerca de esta aplicación">i</button>';
   } else {
     const s = SCALES[state.id];
     t.innerHTML = '<button class="back" data-act="back"><svg viewBox="0 0 9 15" fill="none"><path d="M8 1L1.5 7.5L8 14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Escalas</button>'
       + '<div style="flex:1;text-align:right;padding-right:4px"><span class="eyebrow">'+esc(s.dom)+'</span></div>'
+      + botonTamano()
       + '<button class="star" data-act="fav" aria-pressed="'+esFav(state.id)+'" aria-label="Marcar como favorita">'
       + '<svg viewBox="0 0 20 19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round">'
       + '<path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></svg></button>';
@@ -3059,7 +3058,7 @@ function renderTabs(){
   const n = Object.keys(VGI).length;
   const nPrev = renderTabs.n; renderTabs.n = n;
   const shortLabel = {clinico:'Clín.', funcional:'Func.', mental:'Mental', social:'Social', paliativo:'Paliat.'};
-  $('#tabs').innerHTML = '<div class="nav-brand"><img class="brand-logo-mark" src="icon-192.png" width="42" height="42" alt="" aria-hidden="true"><div><strong>VGI Digital</strong><small>Versión 2.19.1</small></div></div>'
+  $('#tabs').innerHTML = '<div class="nav-brand"><img class="brand-logo-mark" src="icon-192.png" width="42" height="42" alt="" aria-hidden="true"><div><strong>VGI Digital</strong><small>Versión 2.20.0</small></div></div>'
     + '<button class="tab-inicio" data-tab="inicio" aria-label="Inicio" style="--tab:var(--marca-agua)" '+(state.view==='home'?'aria-current="true"':'')+'>'
     + '<span class="mark"></span>'+tabIcon('inicio')+'<span class="tabtext"><span class="tab-full">Inicio</span><span class="tab-short">Inicio</span></span></button>'
     + '<div class="nav-label">Dominios de valoración</div>'
@@ -3158,7 +3157,7 @@ function renderScale(){
   if(state.showResult) return renderResult();
 
   let html = '<div class="scale-head">'
-    + '<span class="eyebrow" style="font-family:\'IBM Plex Mono\',monospace;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--eje)">'+esc(s.name)+'</span>'
+    + '<span class="eyebrow" style="font-family:\'IBM Plex Mono\',monospace;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--eje)">'+esc(s.name)+'</span>'
     + '<h2>'+esc(s.full)+'</h2><p>'+esc(s.blurb)+'</p></div>';
 
   s.items.forEach((it,i)=>{
@@ -3180,17 +3179,17 @@ function renderScale(){
         + '<button class="chip chip-ninguna" data-ninguna="'+i+'" aria-pressed="'+(state.ans[i]!==undefined && !sel.length)+'">Ninguna</button></div>'
         + '<div class="derived">Seleccionadas: <strong id="mc'+i+'">'+sel.length+'</strong> · Puntaje del ítem: <strong id="ms'+i+'">'+multiScore(it,sel)+'</strong></div>';
     } else if(it.type==='num'){
-      html += '<div class="calc"><div class="field"><label>'+esc(it.label||'Valor')+'</label>'
-        + '<input type="text" inputmode="decimal" autocomplete="off" data-num="'+it.key+'" value="'+esc(state.extra[it.key]??'')+'" placeholder="—"></div></div>';
+      html += '<div class="calc"><div class="field"><label for="f-'+it.key+'">'+esc(it.label||'Valor')+'</label>'
+        + '<input type="text" id="f-'+it.key+'" inputmode="decimal" autocomplete="off" data-num="'+it.key+'" value="'+esc(state.extra[it.key]??'')+'" placeholder="—"></div></div>';
     } else if(it.type==='weight'){
       html += '<div class="calc">'
-        + '<div class="field"><label>Peso hace un año (kg)</label><input type="text" inputmode="decimal" autocomplete="off" data-num="wPrev" value="'+esc(state.extra.wPrev??'')+'" placeholder="—"></div>'
-        + '<div class="field"><label>Peso actual (kg)</label><input type="text" inputmode="decimal" autocomplete="off" data-num="wNow" value="'+esc(state.extra.wNow??'')+'" placeholder="—"></div></div>'
+        + '<div class="field"><label for="f-wPrev">Peso hace un año (kg)</label><input type="text" id="f-wPrev" inputmode="decimal" autocomplete="off" data-num="wPrev" value="'+esc(state.extra.wPrev??'')+'" placeholder="—"></div>'
+        + '<div class="field"><label for="f-wNow">Peso actual (kg)</label><input type="text" id="f-wNow" inputmode="decimal" autocomplete="off" data-num="wNow" value="'+esc(state.extra.wNow??'')+'" placeholder="—"></div></div>'
         + '<div class="derived" id="wOut">'+weightText()+'</div>' + optsHTML(it.o,i);
     } else if(it.type==='bmi'){
       html += '<div class="calc">'
-        + '<div class="field"><label>Peso (kg)</label><input type="text" inputmode="decimal" autocomplete="off" data-num="peso" value="'+esc(state.extra.peso??'')+'" placeholder="—"></div>'
-        + '<div class="field"><label>Talla (cm)</label><input type="text" inputmode="decimal" autocomplete="off" data-num="talla" value="'+esc(state.extra.talla??'')+'" placeholder="—"></div></div>'
+        + '<div class="field"><label for="f-peso">Peso (kg)</label><input type="text" id="f-peso" inputmode="decimal" autocomplete="off" data-num="peso" value="'+esc(state.extra.peso??'')+'" placeholder="—"></div>'
+        + '<div class="field"><label for="f-talla">Talla (cm)</label><input type="text" id="f-talla" inputmode="decimal" autocomplete="off" data-num="talla" value="'+esc(state.extra.talla??'')+'" placeholder="—"></div></div>'
         + '<div class="derived" id="bmiOut">'+bmiText()+'</div>' + optsHTML(it.o,i);
     } else {
       html += optsHTML(it.o,i);
@@ -3248,7 +3247,7 @@ function renderResult(){
   }
 
   $('#view').innerHTML = '<div class="result"><div class="band"></div><div class="body">'
-    + '<span class="eyebrow" style="font-family:\'IBM Plex Mono\',monospace;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--eje)">'+esc(s.name)+' · resultado</span>'
+    + '<span class="eyebrow" style="font-family:\'IBM Plex Mono\',monospace;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--eje)">'+esc(s.name)+' · resultado</span>'
     + big
     + '<div class="verdict '+toneClass+'">'+esc(r.t)+'</div>'
     + (s.max?franjaHTML(s, score):'')
@@ -3294,11 +3293,11 @@ function renderScorebar(){
   const falta = inicio ? s.items.length : s.items.length - answered();
   const previo = bar.querySelector('.inner');
   const valPrev = previo ? (previo.querySelector('.val')||{}).textContent : null;
-  const html = '<div class="inner"><div class="sb-prog" aria-hidden="true"><i></i></div><div>'
+  const html = '<div class="inner"><div class="sb-prog" aria-hidden="true"><i></i></div><div class="sb-pje">'
     + '<div class="lbl">'+(!inicio && falta ? (s.max?'Puntaje parcial':'Criterios parciales') : (s.max?'Puntaje':'Criterios'))+'</div>'
     + (inicio ? '<div class="val val-empty">Sin iniciar</div></div>'
        : '<div class="val">'+(s.max?fmt(total()):answered())+'<span> / '+(s.max?fmt(s.max):s.items.length)+'</span></div></div>')
-    + '<div style="font-family:\'IBM Plex Mono\',monospace;font-size:11px;opacity:.6">'
+    + '<div class="sb-falta">'
     + (falta ? 'faltan '+falta+'<br>ítem'+(falta===1?'':'s')+' por responder' : 'todos los ítems<br>respondidos')
     + '</div>'
     + '<button class="go" data-act="result" data-falta="'+falta+'">Interpretar</button></div>';
@@ -3341,29 +3340,29 @@ function renderTool(){
 
   $('#view').innerHTML =
     '<div class="scale-head">'
-    + '<span class="eyebrow" style="font-family:\'IBM Plex Mono\',monospace;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--eje)">'+esc(s.name)+'</span>'
+    + '<span class="eyebrow" style="font-family:\'IBM Plex Mono\',monospace;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--eje)">'+esc(s.name)+'</span>'
     + '<h2>'+esc(s.full)+'</h2><p>'+esc(s.blurb)+'</p></div>'
 
     + '<div class="item"><div class="num">Paso 1 · Opioide actual</div>'
     + '<div class="q">¿Qué recibe el paciente?</div>'
     + '<p class="hint">Calcule primero la dosis total que recibe en 24 horas, sumando la dosis de base y los rescates que esté usando de forma regular.</p>'
-    + '<div class="calc"><div class="field"><label>Opioide y vía</label>'
-    + '<select data-op="from">'+opt(OPIOIDES,t.from,x=>x.id,opiLabel)+'</select></div></div>'
-    + '<div class="calc"><div class="field"><label>Dosis total en 24 horas ('+esc(o.u)+')</label>'
-    + '<input type="text" inputmode="decimal" autocomplete="off" data-op="dose" value="'+esc(t.dose)+'" placeholder="—"></div></div>'
+    + '<div class="calc"><div class="field"><label for="op-from">Opioide y vía</label>'
+    + '<select id="op-from" data-op="from">'+opt(OPIOIDES,t.from,x=>x.id,opiLabel)+'</select></div></div>'
+    + '<div class="calc"><div class="field"><label for="op-dose">Dosis total en 24 horas ('+esc(o.u)+')</label>'
+    + '<input type="text" id="op-dose" inputmode="decimal" autocomplete="off" data-op="dose" value="'+esc(t.dose)+'" placeholder="—"></div></div>'
     + (o.parche?'<p class="hint" style="margin-top:10px">Para los parches ingrese la velocidad de liberación en microgramos por hora, no el número de parches.</p>'
       : '<div class="calc" style="margin-top:8px">'
-        + '<div class="field"><label>Dosis por toma ('+esc(o.u)+')</label>'
-        + '<input type="text" inputmode="decimal" autocomplete="off" data-op="dpt" value="'+esc(t.dpt||'')+'" placeholder="—"></div>'
-        + '<div class="field"><label>Tomas al día</label>'
-        + '<input type="text" inputmode="decimal" autocomplete="off" data-op="tomas" value="'+esc(t.tomas||'')+'" placeholder="—"></div></div>'
+        + '<div class="field"><label for="op-dpt">Dosis por toma ('+esc(o.u)+')</label>'
+        + '<input type="text" id="op-dpt" inputmode="decimal" autocomplete="off" data-op="dpt" value="'+esc(t.dpt||'')+'" placeholder="—"></div>'
+        + '<div class="field"><label for="op-tomas">Tomas al día</label>'
+        + '<input type="text" id="op-tomas" inputmode="decimal" autocomplete="off" data-op="tomas" value="'+esc(t.tomas||'')+'" placeholder="—"></div></div>'
         + '<div class="derived" id="opidpt">'+opiDptText()+'</div>')
     + '</div>'
 
     + '<div class="item"><div class="num">Paso 2 · Opioide de destino</div>'
     + '<div class="q">¿A qué se desea rotar?</div>'
-    + '<div class="calc"><div class="field"><label>Opioide y vía</label>'
-    + '<select data-op="to">'+opt(OPIOIDES,t.to,x=>x.id,opiLabel)+'</select></div></div></div>'
+    + '<div class="calc"><div class="field"><label for="op-to">Opioide y vía</label>'
+    + '<select id="op-to" data-op="to">'+opt(OPIOIDES,t.to,x=>x.id,opiLabel)+'</select></div></div></div>'
 
     + '<div class="item"><div class="num">Paso 3 · Motivo de la rotación</div>'
     + '<div class="q">¿Por qué se rota?</div>'
@@ -3398,7 +3397,7 @@ function renderOpiRes(){
 
   box.innerHTML =
     '<div class="result" style="margin-top:6px"><div class="band"></div><div class="body">'
-    + '<span class="eyebrow" style="font-family:\'IBM Plex Mono\',monospace;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--eje)">Dosis de '+esc(opiLabel(r.d))+'</span>'
+    + '<span class="eyebrow" style="font-family:\'IBM Plex Mono\',monospace;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--eje)">Dosis de '+esc(opiLabel(r.d))+'</span>'
     + '<div class="score" style="margin-top:8px"><span class="n'+(dfmt(r.final).length>4?' sm':'')+'">'+dfmt(r.final)+'</span>'
     + '<span class="d">'+(r.d.parche?'mcg/h':uni(r.d.u).trim()+' al día')+'</span></div>'
     + (mismo?'<div class="verdict v-warn">Ajuste de dosis, no rotación</div>':'')
@@ -3413,13 +3412,13 @@ function renderOpiRes(){
         + r.motivo.d)+'</p>'
 
     + '<div class="sub" style="border-top:1px solid var(--line)">'
-    + '<div style="font-family:\'IBM Plex Mono\',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-2);font-weight:600;margin-bottom:8px">Cómo se llegó a esa dosis</div>'
+    + '<div style="font-family:\'IBM Plex Mono\',monospace;font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-2);font-weight:600;margin-bottom:8px">Cómo se llegó a esa dosis</div>'
     + '<div class="breakdown" style="margin-top:0">'
     + '<div><span>Dosis de origen en 24 horas</span><span>'+dfmt(r.dosis)+uni(r.o.u)+'</span></div>'
     + '<div><span>Equivalente de morfina oral</span><span>'+dfmt(r.emo)+' mg</span></div>'
     + '<div><span>Dosis equianalgésica bruta</span><span>'+dfmt(r.bruta)+uni(r.d.u)+'</span></div>'
     + '<div><span>'+esc(r.motivo.l)+'</span><span>'+(r.motivo.r?'−'+r.motivo.r+' %':'sin reducción')+'</span></div>'
-    + '<div style="border-bottom:none;padding-top:7px;font-size:14px;color:var(--ink);font-weight:600"><span>'
+    + '<div style="border-bottom:none;padding-top:7px;font-size:.875rem;color:var(--ink);font-weight:600"><span>'
     + (r.d.parche?'Velocidad de liberación':'Dosis total en 24 horas')+'</span><span>'+dfmt(r.final)+uni(r.d.u)+'</span></div>'
     + '</div></div>'
 
@@ -3610,7 +3609,7 @@ function renderAbout(){
   + '</details>'
 
   + '<div class="sig">'
-  + '<span class="eyebrow" style="font-family:\'IBM Plex Mono\',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)">Desarrollo</span>'
+  + '<span class="eyebrow" style="font-family:\'IBM Plex Mono\',monospace;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)">Desarrollo</span>'
   + '<div class="cab">'
   + '<img class="retrato" src="' + RETRATO + '" alt="Cristian Camilo Llano Ceballos" width="82" height="82" decoding="async">'
   + '<div><div class="name">Cristian Camilo Llano Ceballos</div>'
@@ -3621,7 +3620,7 @@ function renderAbout(){
 
   + '<h3>Cómo citar</h3>'
   + '<p>El identificador permanente de esta herramienta es un DOI, que resuelve al depósito en el Open Science Framework. Es el que debe citarse, no la dirección de la página.</p>'
-  + '<div class="cite">Llano Ceballos CC. VGI Digital: herramienta digital para la Valoración Geriátrica Integral (versión 2.19.1) [software]. Open Science Framework; 2026. DOI <a href="https://doi.org/10.17605/OSF.IO/KMX8H" target="_blank" rel="noopener noreferrer">10.17605/OSF.IO/KMX8H</a></div>'
+  + '<div class="cite">Llano Ceballos CC. VGI Digital: herramienta digital para la Valoración Geriátrica Integral (versión 2.20.0) [software]. Open Science Framework; 2026. DOI <a href="https://doi.org/10.17605/OSF.IO/KMX8H" target="_blank" rel="noopener noreferrer">10.17605/OSF.IO/KMX8H</a></div>'
   + '<p>Depósito: <a href="https://osf.io/kmx8h/" target="_blank" rel="noopener noreferrer">osf.io/kmx8h</a>. Código fuente: <a href="https://github.com/drcllano/vgi-herramienta-digital" target="_blank" rel="noopener noreferrer">github.com/drcllano/vgi-herramienta-digital</a>, donde el archivo CITATION.cff trae los metadatos de citación en formato legible por gestores bibliográficos.</p>'
 
   + '<h3>Comentarios y sugerencias</h3>'
@@ -3633,6 +3632,7 @@ function renderAbout(){
   + '<p>A la Unidad de Geriatría del Hospital Universitario San Ignacio, y en particular a los doctores Diego Andrés Chavarro Carvajal, Carlos Alberto Cano Gutiérrez y Rodrigo Alberto Heredia Ramírez, por su respaldo a esta herramienta y por el manual que le da su contenido.</p>'
 
   + '<details class="acc"><summary>Historial de versiones</summary>'
+  + '<div class="cite"><strong>2.20.0</strong> · Legibilidad, espacio en pantalla y accesibilidad, a petición del autor. Ningún texto mide menos de 12 px, y el ajuste de tamaño de texto (normal, grande o muy grande) agranda ahora toda la letra; se cambia con el botón "Aa" del encabezado. En el celular, mientras se responde una escala, la barra de puntaje ocupa el lugar de la barra de navegación, que vuelve en el resultado. Cada campo y cada menú tienen nombre para los lectores de pantalla, el texto cumple el contraste mínimo (4,5:1) en el tema claro y en el oscuro, y con letra grande en pantallas angostas ningún botón ni texto queda cortado. Solo cambia la presentación: ninguna escala, puntaje, punto de corte ni interpretación cambia, y las reglas del conversor, la Trayectoria y Vacunas no cambian.</div>'
   + '<div class="cite"><strong>2.19.1</strong> · Corrección del funcionamiento sin conexión. Al abrir una dirección del sitio que no existe, o un archivo como manifest.json, la aplicación guardaba esa página como su copia sin conexión, y sin señal se veía esa página en lugar de la herramienta. Ahora solo la propia aplicación, cuando llega bien, renueva esa copia. Ninguna escala, puntaje, punto de corte ni interpretación cambia; el conversor, la Trayectoria y Vacunas no cambian.</div>'
   + '<div class="cite"><strong>2.19.0</strong> · Estética de las piezas de difusión, a petición del autor. Los títulos y las cifras pasan de Fraunces a Montserrat de peso 800, la misma letra de las piezas para redes, para homogeneizar las fuentes; una franja de marca de lima a aguamarina recorre el borde superior; las bandas del resultado son más gruesas y redondeadas, y el Inicio dice "Más que escalas, una valoración integral". Solo cambia la presentación: ninguna escala, puntaje, punto de corte ni interpretación cambia; el conversor, la Trayectoria y Vacunas no cambian.</div>'
   + '<div class="cite"><strong>2.18.1</strong> · Vacunas, rediseño a petición del autor. En lugar de una lista para llenar, la sección muestra primero, según la edad y el contexto del paciente, un menú desplegable con las vacunas indicadas, las que pueden considerarse según el caso y las contraindicadas, cada una con su esquema y su motivo. Después se registra, con un toque, si el paciente la tiene o no (el año o las dosis son opcionales; en el neumococo, cuál recibió), y el texto para copiar empieza por las vacunas aplicadas. Se retiran las menciones al PAI. Las reglas, los puntos de corte y las recomendaciones no cambian; ninguna escala, puntaje ni interpretación cambia.</div>'
@@ -3685,7 +3685,7 @@ function renderAbout(){
   + '<div class="cite"><strong>1.0</strong> · Nueve escalas basadas en el manual de 2020.</div>'
   + '</details>'
 
-  + '<p class="disclaimer">Versión 2.19.1 · '+new Date().getFullYear()+'. Los derechos sobre el manual pertenecen a sus autores y a la Pontificia Universidad Javeriana, cuyos editores autorizaron su uso en esta herramienta. Uso exclusivamente educativo y de investigación, sin finalidad comercial; algunos instrumentos tienen titular de derechos propio (ver NOTICE.md). Código bajo licencia PolyForm Noncommercial 1.0.0.</p>'
+  + '<p class="disclaimer">Versión 2.20.0 · '+new Date().getFullYear()+'. Los derechos sobre el manual pertenecen a sus autores y a la Pontificia Universidad Javeriana, cuyos editores autorizaron su uso en esta herramienta. Uso exclusivamente educativo y de investigación, sin finalidad comercial; algunos instrumentos tienen titular de derechos propio (ver NOTICE.md). Código bajo licencia PolyForm Noncommercial 1.0.0.</p>'
   + '</div>';
 }
 
@@ -3749,11 +3749,20 @@ function copiar(txt, btn){
 function copySummary(btn){ copiar(summaryText(), btn); }
 
 /* ------------------------ TAMAÑO DE TEXTO ------------------------ */
+/* 2.20.0: el tamaño se aplica a la raíz (html), así que agranda todo el texto.
+   El botón "Aa" del encabezado lo cambia en ciclo desde cualquier pantalla. */
+const TAMANOS = ['normal', 'grande', 'muy grande'];
 function setTamano(n){
   store.set('tsize', n);
-  document.body.className = n===1 ? 'tg1' : n===2 ? 'tg2' : '';
+  document.documentElement.classList.toggle('tg1', n===1);
+  document.documentElement.classList.toggle('tg2', n===2);
   const g = document.querySelector('.sizer');
   if(g) g.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed', +b.dataset.t===n));
+  document.querySelectorAll('[data-act="tsize-ciclo"]').forEach(b=>b.setAttribute('aria-label', botonTamanoNombre(n)));
+}
+function botonTamanoNombre(n){ return 'Tamaño de texto: '+TAMANOS[n]+'. Toque para cambiarlo'; }
+function botonTamano(){
+  return '<button class="glyph tsize-btn" data-act="tsize-ciclo" aria-label="'+botonTamanoNombre(store.get('tsize',0))+'"><span aria-hidden="true">Aa</span></button>';
 }
 
 /* ---------------------------- EVENTOS ---------------------------- */
@@ -3832,6 +3841,12 @@ document.addEventListener('click', e=>{
     if(a==='vgicopy'){ copiar(vgiTexto(), act); }
     if(a==='vgiclear'){ VGI = {}; render(); }
     if(a==='tsize'){ setTamano(+act.dataset.t); }
+    if(a==='tsize-ciclo'){
+      const n = (store.get('tsize',0)+1) % 3;
+      setTamano(n);
+      const aviso = document.getElementById('aviso-tamano');
+      if(aviso){ aviso.textContent = 'Tamaño de texto: '+TAMANOS[n]; aviso.classList.add('ver'); clearTimeout(aviso._t); aviso._t = setTimeout(()=>aviso.classList.remove('ver'), 1600); }
+    }
     if(a==='reset'){ state = {...state, ans:{}, sel:{}, multi:{}, extra:{}, flagPend:false, showResult:false}; initScale(); render(); }
     return;
   }
@@ -4149,8 +4164,8 @@ function trayHospHTML(){
   let html = '<div class="item"><div class="num">Índice de Barthel · actividad por actividad</div>'
     + '<div class="q">Basal premórbido, ingreso y alta</div>'
     + '<p class="hint">El basal es cómo estaba unas dos semanas antes de enfermarse. La trayectoria se calcula sobre cada actividad, no solo sobre el total.</p>'
-    + '<div class="calc"><div class="field"><label>Fuente del basal</label>'
-    + traySelect('data-tr="fuente"', h.fuente, [{v:'paciente',l:'Referido por el paciente'},{v:'cuidador',l:'Referido por el cuidador'},{v:'historia',l:'Historia clínica'}], 'Sin especificar')
+    + '<div class="calc"><div class="field"><label for="tr-fuente">Fuente del basal</label>'
+    + traySelect('id="tr-fuente" data-tr="fuente"', h.fuente, [{v:'paciente',l:'Referido por el paciente'},{v:'cuidador',l:'Referido por el cuidador'},{v:'historia',l:'Historia clínica'}], 'Sin especificar')
     + '</div></div>'
     + '<div class="tr-llenar">'+TRAY_MOM.map(m=>'<button class="btn" data-act="traymax" data-mom="'+m.k+'">'+m.l+': todo independiente</button>').join('')+'</div>';
   items.forEach((it,i)=>{
@@ -4172,8 +4187,8 @@ function trayHospHTML(){
 
   html += '<div class="item"><div class="num">Marcadores (no se comparan)</div>'
     + '<div class="calc">'
-    + '<div class="field"><label>SPPB al alta (0 a 12)</label><input type="text" inputmode="numeric" autocomplete="off" data-tr="sppb" value="'+esc(h.sppb)+'" placeholder="—"></div>'
-    + '<div class="field"><label>4AT más alto en la estancia (0 a 12)</label><input type="text" inputmode="numeric" autocomplete="off" data-tr="at4" value="'+esc(h.at4)+'" placeholder="—"></div>'
+    + '<div class="field"><label for="tr-sppb">SPPB al alta (0 a 12)</label><input type="text" id="tr-sppb" inputmode="numeric" autocomplete="off" data-tr="sppb" value="'+esc(h.sppb)+'" placeholder="—"></div>'
+    + '<div class="field"><label for="tr-at4">4AT más alto en la estancia (0 a 12)</label><input type="text" id="tr-at4" inputmode="numeric" autocomplete="off" data-tr="at4" value="'+esc(h.at4)+'" placeholder="—"></div>'
     + '</div><p class="hint" style="margin-top:10px">La SPPB al alta sirve como punto de partida del seguimiento ambulatorio.</p></div>';
   return html;
 }
@@ -4182,8 +4197,8 @@ function trayAmbHTML(){
   const A = TRAY.amb;
   let html = '<div class="item"><div class="num">Fechas</div>'
     + '<div class="calc">'
-    + '<div class="field"><label>Medición previa</label><input type="date" data-tr="f1" value="'+esc(A.f1)+'"></div>'
-    + '<div class="field"><label>Medición actual</label><input type="date" data-tr="f2" value="'+esc(A.f2)+'"></div>'
+    + '<div class="field"><label for="tr-f1">Medición previa</label><input type="date" id="tr-f1" data-tr="f1" value="'+esc(A.f1)+'"></div>'
+    + '<div class="field"><label for="tr-f2">Medición actual</label><input type="date" id="tr-f2" data-tr="f2" value="'+esc(A.f2)+'"></div>'
     + '</div></div>'
     + '<div class="item"><div class="num">Escalas</div><div class="q">¿Qué quiere comparar?</div>'
     + '<div class="tr-chips">'
@@ -4194,7 +4209,7 @@ function trayAmbHTML(){
     const s = SCALES[id], R = trayRango(id), v = A.v[id] || {a:'',b:''};
     const campo = (k,l)=> id==='cfs'
       ? '<div class="field"><label>'+l+'</label>'+traySelect('data-tr="amb" data-id="cfs" data-k="'+k+'"', v[k], SCALES.cfs.items[0].o.map(o=>({v:o.v,l:trayCorto(o.l)})))+'</div>'
-      : '<div class="field"><label>'+l+' ('+R.min+' a '+R.max+')</label><input type="text" inputmode="numeric" autocomplete="off" data-tr="amb" data-id="'+id+'" data-k="'+k+'" value="'+esc(v[k])+'" placeholder="—"></div>';
+      : '<div class="field"><label for="tr-amb-'+id+'-'+k+'">'+l+' ('+R.min+' a '+R.max+')</label><input type="text" id="tr-amb-'+id+'-'+k+'" inputmode="numeric" autocomplete="off" data-tr="amb" data-id="'+id+'" data-k="'+k+'" value="'+esc(v[k])+'" placeholder="—"></div>';
     html += '<div class="item tr-amb" style="--eje:var(--'+s.eje+')"><div class="num">'+esc(s.dom)+(id==='zarit'?' · se refiere al cuidador, no al paciente':'')+'</div>'
       + '<div class="q">'+esc(s.name)+'</div>'
       + '<div class="calc">'+campo('a','Previa')+campo('b','Actual')+'</div>'
@@ -4248,7 +4263,7 @@ function trayCfsHTML(){
   const c = TRAY.hosp.cfs;
   if(c.bas==='' || c.alt==='') return '';
   const v = trayVeredicto('cfs', +c.bas, +c.alt);
-  return '<div class="derived tr-cfs-r">CFS basal '+c.bas+(c.ing!==''?', ingreso '+c.ing:'')+', alta '+c.alt+'. <span class="verdict v-'+v.tono+'" style="display:inline-block;font-size:12px;padding:2px 9px">'+esc(v.t)+'</span>'
+  return '<div class="derived tr-cfs-r">CFS basal '+c.bas+(c.ing!==''?', ingreso '+c.ing:'')+', alta '+c.alt+'. <span class="verdict v-'+v.tono+'" style="display:inline-block;font-size:.75rem;padding:2px 9px">'+esc(v.t)+'</span>'
     + (v.d ? ' ('+(v.d>0?'aumentó ':'disminuyó ')+Math.abs(v.d)+' nivel'+(Math.abs(v.d)===1?'':'es')+' frente al basal).' : '.')+'</div>';
 }
 function trayMarcHTML(){

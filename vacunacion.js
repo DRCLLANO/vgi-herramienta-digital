@@ -396,12 +396,12 @@ function chipsHTML(){
 function campo(k, label, opciones, ph){
   const origen = VAC.origen[k] ? '<span class="vac-origen">Tomado del resumen de la VGI</span>' : '';
   if(opciones){
-    return '<div class="field"><label>'+esc(label)+'</label><select data-vac="campo" data-k="'+k+'">'
+    return '<div class="field"><label for="vac-'+k+'">'+esc(label)+'</label><select id="vac-'+k+'" data-vac="campo" data-k="'+k+'">'
       + '<option value="">Sin dato</option>'
       + opciones.map(o=>'<option value="'+o.v+'"'+(String(VAC[k])===String(o.v)?' selected':'')+'>'+esc(o.l)+'</option>').join('')
       + '</select>'+origen+'</div>';
   }
-  return '<div class="field"><label>'+esc(label)+'</label><input type="text" inputmode="numeric" autocomplete="off" data-vac="campo" data-k="'+k+'" value="'+esc(VAC[k])+'" placeholder="'+(ph||'')+'">'+origen+'</div>';
+  return '<div class="field"><label for="vac-'+k+'">'+esc(label)+'</label><input type="text" id="vac-'+k+'" inputmode="numeric" autocomplete="off" data-vac="campo" data-k="'+k+'" value="'+esc(VAC[k])+'" placeholder="'+(ph||'')+'">'+origen+'</div>';
 }
 
 function derivadosHTML(){
@@ -451,10 +451,10 @@ function registroHTML(R){
       const t = VAC.tiene[f.id] || {};
       const extra = t.v==='si'
         ? (f.id==='neumococo'
-            ? '<div class="vac-reg-x"><div class="field"><label>Cuál recibió</label><select data-vac="neumo">'
+            ? '<div class="vac-reg-x"><div class="field"><label for="vac-neumo">Cuál recibió</label><select id="vac-neumo" data-vac="neumo">'
               + NEUMO_PREVIA.filter(o=>o.v!=='ninguna').map(o=>'<option value="'+o.v+'"'+(VAC.neumo===o.v?' selected':'')+'>'+esc(o.l)+'</option>').join('')
-              + '</select></div><div class="field"><label>Año (opcional)</label><input type="text" autocomplete="off" data-vac="tienex" data-id="neumococo" value="'+esc(t.x||'')+'" placeholder="Ej.: 2024"></div></div>'
-            : '<div class="vac-reg-x"><div class="field"><label>Año o dosis (opcional)</label><input type="text" autocomplete="off" data-vac="tienex" data-id="'+f.id+'" value="'+esc(t.x||'')+'" placeholder="Ej.: 2026, o 1 de 2 dosis"></div></div>')
+              + '</select></div><div class="field"><label for="vac-x-neumococo">Año (opcional)</label><input type="text" id="vac-x-neumococo" autocomplete="off" data-vac="tienex" data-id="neumococo" value="'+esc(t.x||'')+'" placeholder="Ej.: 2024"></div></div>'
+            : '<div class="vac-reg-x"><div class="field"><label for="vac-x-'+f.id+'">Año o dosis (opcional)</label><input type="text" id="vac-x-'+f.id+'" autocomplete="off" data-vac="tienex" data-id="'+f.id+'" value="'+esc(t.x||'')+'" placeholder="Ej.: 2026, o 1 de 2 dosis"></div></div>')
         : '';
       return '<div class="vac-reg" id="reg-'+f.id+'"><div class="vac-reg-fila"><span class="vac-reg-nom">'+esc(f.nombre)+'</span>'
         + '<span class="vac-reg-b"><button class="chip" data-vac="tiene" data-id="'+f.id+'" data-v="si" aria-pressed="'+(t.v==='si')+'">La tiene</button>'
@@ -481,7 +481,7 @@ function resultadoHTML(){
 function renderVac(){
   $('#view').innerHTML =
     '<div class="scale-head">'
-    + '<span class="eyebrow" style="font-family:\'IBM Plex Mono\',monospace;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--eje)">Promoción y prevención</span>'
+    + '<span class="eyebrow" style="font-family:\'IBM Plex Mono\',monospace;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--eje)">Promoción y prevención</span>'
     + '<h2>Vacunación del adulto mayor</h2>'
     + '<p>Según la edad y el contexto del paciente, las vacunas indicadas con su esquema. Luego registre cuáles tiene y copie el resultado para la historia clínica. Basada en el Consenso Colombiano de Vacunación en el Adulto 2026 (ACMI).</p></div>'
     + '<section class="item vac-form"><h3 class="vac-paso-t"><span>1</span>Contexto del paciente</h3>'
@@ -556,6 +556,7 @@ renderTop = function(){
   $('#topbar').innerHTML = '<div style="flex:1">'
     + '<span class="eyebrow" style="color:var(--ink-2)">Promoción y prevención</span>'
     + '<h1>Vacunas</h1></div>'
+    + botonTamano()
     + '<button class="glyph" data-act="about" aria-label="Acerca de esta aplicación">i</button>';
 };
 
