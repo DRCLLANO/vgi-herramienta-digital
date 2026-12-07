@@ -24,7 +24,14 @@ miran porque no es cálculo:
    `?utm_source=` y una etiqueta válida se registra un solo evento
    "origen/<etiqueta>" (en minúsculas), y con una etiqueta inválida o sin
    etiqueta no se registra ninguno. GoatCounter se sustituye por un registro
-   local, porque la prueba corre sin red.
+   local, porque la prueba corre sin red. Desde la 2.19.1, la copia sin
+   conexión: la prueba sirve el repositorio por HTTP en la misma ruta que
+   GitHub Pages (el service worker no funciona con `file://`), sin caché HTTP
+   y sin acceso a ningún otro servidor; espera a que el service worker tome
+   el control, abre una dirección inexistente (404) y `manifest.json`, y
+   comprueba que la copia guardada de `index.html` sigue siendo la aplicación
+   y que, con el servidor apagado, la aplicación abre. Sobre la 2.19.0 falla:
+   sin conexión se veía el contenido de `manifest.json`.
 
 ```
 node verificacion/verificar-integridad.mjs > resultado-integridad.json

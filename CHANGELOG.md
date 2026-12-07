@@ -3,6 +3,28 @@
 Transcrito del historial que la propia aplicación muestra en su sección
 "Acerca de".
 
+## 2.19.1
+
+Corrección del funcionamiento sin conexión. Ninguna escala, puntaje, punto de
+corte ni interpretación cambia; el conversor, la Trayectoria y Vacunas no
+cambian.
+
+- El service worker guardaba como copia sin conexión de la aplicación la
+  respuesta de cualquier página del sitio que se abriera: una dirección
+  inexistente (página de error 404) o un archivo como `manifest.json`. Sin
+  señal, la aplicación instalada mostraba esa página en lugar de la
+  herramienta. Ahora solo la página de la aplicación (la raíz o `index.html`,
+  con o sin parámetros), y solo si llega bien, renueva esa copia (`sw.js`).
+- Al publicarse la versión, el cambio de `CACHE` borra las copias anteriores,
+  así que una copia ya dañada en un dispositivo se reemplaza sola con la
+  actualización.
+- Prueba nueva en `verificar-integridad.mjs`: sirve el repositorio por HTTP en
+  la misma ruta que GitHub Pages, sin acceso a otros servidores, abre una
+  dirección inexistente y `manifest.json`, y comprueba que la copia sigue
+  siendo la aplicación y que la aplicación abre sin conexión. Sobre la 2.19.0
+  la prueba falla (sin conexión se veía el contenido de `manifest.json`); con
+  la corrección, se supera.
+
 ## 2.19.0
 
 Estética de las piezas de difusión, a petición del autor. Solo cambia la

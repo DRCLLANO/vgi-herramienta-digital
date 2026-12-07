@@ -60,9 +60,9 @@
   "url": "https://drcllano.github.io/vgi-herramienta-digital/",
   "identifier": "https://doi.org/10.17605/OSF.IO/KMX8H",
   "sameAs": ["https://doi.org/10.17605/OSF.IO/KMX8H", "https://osf.io/kmx8h/"],
-  "softwareVersion": "2.19.0",
+  "softwareVersion": "2.19.1",
   "datePublished": "2026-09-10",
-  "dateModified": "2026-12-02",
+  "dateModified": "2026-12-07",
   "inLanguage": "es",
   "applicationCategory": "HealthApplication",
   "operatingSystem": "Cualquier sistema con navegador web",
@@ -3059,7 +3059,7 @@ function renderTabs(){
   const n = Object.keys(VGI).length;
   const nPrev = renderTabs.n; renderTabs.n = n;
   const shortLabel = {clinico:'Clín.', funcional:'Func.', mental:'Mental', social:'Social', paliativo:'Paliat.'};
-  $('#tabs').innerHTML = '<div class="nav-brand"><img class="brand-logo-mark" src="icon-192.png" width="42" height="42" alt="" aria-hidden="true"><div><strong>VGI Digital</strong><small>Versión 2.19.0</small></div></div>'
+  $('#tabs').innerHTML = '<div class="nav-brand"><img class="brand-logo-mark" src="icon-192.png" width="42" height="42" alt="" aria-hidden="true"><div><strong>VGI Digital</strong><small>Versión 2.19.1</small></div></div>'
     + '<button class="tab-inicio" data-tab="inicio" aria-label="Inicio" style="--tab:var(--marca-agua)" '+(state.view==='home'?'aria-current="true"':'')+'>'
     + '<span class="mark"></span>'+tabIcon('inicio')+'<span class="tabtext"><span class="tab-full">Inicio</span><span class="tab-short">Inicio</span></span></button>'
     + '<div class="nav-label">Dominios de valoración</div>'
@@ -3621,7 +3621,7 @@ function renderAbout(){
 
   + '<h3>Cómo citar</h3>'
   + '<p>El identificador permanente de esta herramienta es un DOI, que resuelve al depósito en el Open Science Framework. Es el que debe citarse, no la dirección de la página.</p>'
-  + '<div class="cite">Llano Ceballos CC. VGI Digital: herramienta digital para la Valoración Geriátrica Integral (versión 2.19.0) [software]. Open Science Framework; 2026. DOI <a href="https://doi.org/10.17605/OSF.IO/KMX8H" target="_blank" rel="noopener noreferrer">10.17605/OSF.IO/KMX8H</a></div>'
+  + '<div class="cite">Llano Ceballos CC. VGI Digital: herramienta digital para la Valoración Geriátrica Integral (versión 2.19.1) [software]. Open Science Framework; 2026. DOI <a href="https://doi.org/10.17605/OSF.IO/KMX8H" target="_blank" rel="noopener noreferrer">10.17605/OSF.IO/KMX8H</a></div>'
   + '<p>Depósito: <a href="https://osf.io/kmx8h/" target="_blank" rel="noopener noreferrer">osf.io/kmx8h</a>. Código fuente: <a href="https://github.com/drcllano/vgi-herramienta-digital" target="_blank" rel="noopener noreferrer">github.com/drcllano/vgi-herramienta-digital</a>, donde el archivo CITATION.cff trae los metadatos de citación en formato legible por gestores bibliográficos.</p>'
 
   + '<h3>Comentarios y sugerencias</h3>'
@@ -3633,6 +3633,7 @@ function renderAbout(){
   + '<p>A la Unidad de Geriatría del Hospital Universitario San Ignacio, y en particular a los doctores Diego Andrés Chavarro Carvajal, Carlos Alberto Cano Gutiérrez y Rodrigo Alberto Heredia Ramírez, por su respaldo a esta herramienta y por el manual que le da su contenido.</p>'
 
   + '<details class="acc"><summary>Historial de versiones</summary>'
+  + '<div class="cite"><strong>2.19.1</strong> · Corrección del funcionamiento sin conexión. Al abrir una dirección del sitio que no existe, o un archivo como manifest.json, la aplicación guardaba esa página como su copia sin conexión, y sin señal se veía esa página en lugar de la herramienta. Ahora solo la propia aplicación, cuando llega bien, renueva esa copia. Ninguna escala, puntaje, punto de corte ni interpretación cambia; el conversor, la Trayectoria y Vacunas no cambian.</div>'
   + '<div class="cite"><strong>2.19.0</strong> · Estética de las piezas de difusión, a petición del autor. Los títulos y las cifras pasan de Fraunces a Montserrat de peso 800, la misma letra de las piezas para redes, para homogeneizar las fuentes; una franja de marca de lima a aguamarina recorre el borde superior; las bandas del resultado son más gruesas y redondeadas, y el Inicio dice "Más que escalas, una valoración integral". Solo cambia la presentación: ninguna escala, puntaje, punto de corte ni interpretación cambia; el conversor, la Trayectoria y Vacunas no cambian.</div>'
   + '<div class="cite"><strong>2.18.1</strong> · Vacunas, rediseño a petición del autor. En lugar de una lista para llenar, la sección muestra primero, según la edad y el contexto del paciente, un menú desplegable con las vacunas indicadas, las que pueden considerarse según el caso y las contraindicadas, cada una con su esquema y su motivo. Después se registra, con un toque, si el paciente la tiene o no (el año o las dosis son opcionales; en el neumococo, cuál recibió), y el texto para copiar empieza por las vacunas aplicadas. Se retiran las menciones al PAI. Las reglas, los puntos de corte y las recomendaciones no cambian; ninguna escala, puntaje ni interpretación cambia.</div>'
   + '<div class="cite"><strong>2.18.0</strong> · Función nueva: Vacunas (promoción y prevención), con destino propio en la barra de navegación, debajo de Resumen. Según la edad (60 a 74 o 75 años o más) y las condiciones del paciente, indica qué vacunas se recomiendan, cuáles pueden considerarse, cuáles conviene individualizar y cuáles están contraindicadas, cada una con su esquema, el motivo, la afirmación del consenso de la que sale y su situación en el PAI. Fuente: Consenso Colombiano de Vacunación en el Adulto 2026 de la ACMI, Partes 1 y 2. La fragilidad, la dependencia y la malnutrición se toman del resumen de la VGI cuando ya están registradas. Lista de chequeo con el estado de cada vacuna, texto para copiar y bloque propio en el resumen de la VGI. Ninguna escala, puntaje, punto de corte ni interpretación cambia; el conversor y la Trayectoria no cambian.</div>'
@@ -3684,7 +3685,7 @@ function renderAbout(){
   + '<div class="cite"><strong>1.0</strong> · Nueve escalas basadas en el manual de 2020.</div>'
   + '</details>'
 
-  + '<p class="disclaimer">Versión 2.19.0 · '+new Date().getFullYear()+'. Los derechos sobre el manual pertenecen a sus autores y a la Pontificia Universidad Javeriana, cuyos editores autorizaron su uso en esta herramienta. Uso exclusivamente educativo y de investigación, sin finalidad comercial; algunos instrumentos tienen titular de derechos propio (ver NOTICE.md). Código bajo licencia PolyForm Noncommercial 1.0.0.</p>'
+  + '<p class="disclaimer">Versión 2.19.1 · '+new Date().getFullYear()+'. Los derechos sobre el manual pertenecen a sus autores y a la Pontificia Universidad Javeriana, cuyos editores autorizaron su uso en esta herramienta. Uso exclusivamente educativo y de investigación, sin finalidad comercial; algunos instrumentos tienen titular de derechos propio (ver NOTICE.md). Código bajo licencia PolyForm Noncommercial 1.0.0.</p>'
   + '</div>';
 }
 
