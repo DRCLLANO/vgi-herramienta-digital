@@ -3,6 +3,47 @@
 Transcrito del historial que la propia aplicación muestra en su sección
 "Acerca de".
 
+## 2.20.0
+
+Legibilidad, espacio en pantalla y accesibilidad, a petición del autor. Solo
+cambia la presentación: ninguna escala, puntaje, punto de corte ni
+interpretación cambia, y las reglas del conversor, la Trayectoria y Vacunas no
+cambian.
+
+- Letra: ningún texto visible mide menos de 12 px (había rótulos de 9 a 11 px,
+  entre ellos las etiquetas de la barra de navegación y los ejes de las
+  gráficas de Trayectoria). Los tamaños de letra pasan de px a rem en
+  `index.html`, `ui-v3.css`, `ui-v4.css`, `ui-v5.css` y `vacunacion.css`, así
+  que también respetan el tamaño de letra que la persona eligió en su
+  navegador.
+- Tamaño de texto: "grande" y "muy grande" cambian el tamaño raíz (110 % y
+  120 %) y agrandan todo el texto; antes solo agrandaban una parte. Botón "Aa"
+  en el encabezado de las listas, las escalas, el conversor, el Resumen, la
+  Trayectoria y Vacunas, que pasa por los tres tamaños y anuncia el elegido.
+- Espacio en el celular: mientras se responde una escala, la barra de puntaje
+  ocupa el lugar de la barra de navegación (que vuelve en el resultado). Con
+  letra grande en pantallas angostas, el botón Interpretar pasa a una segunda
+  línea, el título y la etiqueta del encabezado ceden espacio a los botones,
+  las columnas de la barra de navegación miden al menos lo que su etiqueta, y
+  el campo de búsqueda, las citas y el dibujo de Trayectoria ya no se salen de
+  la pantalla (el campo de búsqueda se salía desde antes).
+- Accesibilidad: los campos y menús del conversor, la Trayectoria, Vacunas y
+  los campos numéricos de las escalas tienen su etiqueta asociada, así que los
+  lectores de pantalla los nombran. El texto cumple el contraste mínimo para
+  texto de WCAG 2.2 AA (4,5:1; 3:1 el texto grande) en el tema claro y en el oscuro: el
+  verde de marca usado como texto pasa a #027D59 en el tema claro, y el número
+  de los pasos de Vacunas va en oscuro en el tema oscuro.
+- Las notas de cálculo, el texto "faltan n ítems" y las preguntas de la lista
+  de respuestas bajo el resultado pasan de letra monoespaciada a IBM Plex Sans
+  (las notas, con cifras tabulares); la monoespaciada queda para cifras y
+  rótulos cortos.
+- Prueba nueva `verificacion/verificar-interfaz.mjs`, incluida en `npm test`:
+  letra mínima, tamaño de texto, botón "Aa", nombres accesibles, contraste en
+  los dos temas, letra monoespaciada, barra de puntaje en el celular,
+  desbordes en 320 px, etiquetas de la barra de navegación en 320, 360 y
+  390 px, y errores de JavaScript. Sobre la 2.19.1 falla en 8 de sus 10
+  comprobaciones; con los cambios, se supera.
+
 ## 2.19.1
 
 Corrección del funcionamiento sin conexión. Ninguna escala, puntaje, punto de

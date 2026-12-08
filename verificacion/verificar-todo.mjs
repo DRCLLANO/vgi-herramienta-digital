@@ -1,4 +1,4 @@
-// Ejecuta las seis pruebas de VGI Digital y resume el resultado.
+// Ejecuta las siete pruebas de VGI Digital y resume el resultado.
 // Uso, desde la raíz del repositorio:  npm test
 // (equivale a: node verificacion/verificar-todo.mjs [carpeta-de-resultados])
 //
@@ -26,7 +26,9 @@ const pruebas = [
   { nombre: 'Trayectoria (clasificación, umbrales de cambio y recorrido)', script: 'verificar-trayectoria.mjs',
     args: ['index.html'], salida: 'resultado-trayectoria.json' },
   { nombre: 'Vacunación (20 casos aprobados, bordes, texto y recorrido)', script: 'verificar-vacunacion.mjs',
-    args: ['index.html'], salida: 'resultado-vacunacion.json' }
+    args: ['index.html'], salida: 'resultado-vacunacion.json' },
+  { nombre: 'Interfaz (legibilidad, espacio y accesibilidad)', script: 'verificar-interfaz.mjs',
+    args: ['index.html'], salida: 'resultado-interfaz.json' }
 ];
 
 const filas = [];

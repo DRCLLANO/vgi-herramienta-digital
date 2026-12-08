@@ -1,0 +1,51 @@
+{
+  "archivo": "index.html",
+  "sha256": "9b15ae02f68125dc0e8b5021315aa06dc436b16efea543745ef039fc7ecaebeb",
+  "version": "2.20.0",
+  "fecha": "2026-12-08T00:55:28.139Z",
+  "casos": [
+    {
+      "nombre": "Letra mínima de 12 px en todo el texto visible",
+      "ok": true
+    },
+    {
+      "nombre": "El ajuste de tamaño de texto agranda todo el texto",
+      "ok": true
+    },
+    {
+      "nombre": "Botón de tamaño de texto en el encabezado de las pantallas de trabajo",
+      "ok": true
+    },
+    {
+      "nombre": "Cada campo, menú y botón tiene nombre accesible",
+      "ok": true
+    },
+    {
+      "nombre": "Contraste del texto de 4,5:1 (3:1 el texto grande), claro y oscuro",
+      "ok": true
+    },
+    {
+      "nombre": "Sin párrafos en letra monoespaciada",
+      "ok": true
+    },
+    {
+      "nombre": "Celular: al responder, la barra de puntaje reemplaza a la navegación",
+      "ok": true
+    },
+    {
+      "nombre": "Sin desbordes a lo ancho con texto muy grande en 320 px",
+      "ok": true
+    },
+    {
+      "nombre": "Las etiquetas de la barra de navegación caben con los tres tamaños de texto",
+      "ok": true
+    },
+    {
+      "nombre": "Carga y recorrido sin errores de JavaScript",
+      "ok": true
+    }
+  ],
+  "fallos": [],
+  "erroresJS": [],
+  "aprobado": true
+}

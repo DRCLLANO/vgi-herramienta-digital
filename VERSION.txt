@@ -1,2 +1,2 @@
-VGI Digital 2.19.1
+VGI Digital 2.20.0
 2026-12-07

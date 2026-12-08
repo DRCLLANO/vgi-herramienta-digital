@@ -17,7 +17,7 @@
 
 /* ---------- 1 · Tipografía: una sola voz de títulos ---------- */
 .top h1{font-family:var(--display);font-weight:800;letter-spacing:-.015em;}
-.card h2{font-family:var(--display);font-weight:800;font-size:19px;letter-spacing:-.012em;}
+.card h2{font-family:var(--display);font-weight:800;font-size:1.1875rem;letter-spacing:-.012em;}
 .scale-head h2{font-family:var(--display);font-weight:800;letter-spacing:-.02em;}
 .score .n{font-family:var(--display);font-weight:800;letter-spacing:-.03em;}
 .scorebar .val{font-family:var(--display);}
@@ -45,10 +45,10 @@
 #view .hero::before{content:"";display:block;width:36px;height:4px;border-radius:2px;background:var(--eje);}
 #view .hero h2{
   font-family:var(--display);font-weight:800;
-  font-size:clamp(28px,4.2vw,38px);line-height:1.05;letter-spacing:-.02em;
+  font-size:clamp(1.75rem,4.2vw,2.375rem);line-height:1.05;letter-spacing:-.02em;
   margin:12px 0 8px;
 }
-#view .hero p{color:var(--ink-2);font-size:14.5px;line-height:1.55;max-width:46em;margin:0;}
+#view .hero p{color:var(--ink-2);font-size:.90625rem;line-height:1.55;max-width:46em;margin:0;}
 #view .hero .cnt{
   margin-top:11px;padding:0;background:none;border-radius:0;
   color:var(--eje);
@@ -56,8 +56,8 @@
 #view .hero .cnt::before{width:8px;height:8px;border-radius:50%;background:var(--eje);}
 @media (max-width:560px){
   #view .hero{display:block;margin-bottom:18px;padding:0;}
-  #view .hero h2{font-size:27px;margin-top:10px;}
-  #view .hero p{font-size:13.5px;}
+  #view .hero h2{font-size:1.6875rem;margin-top:10px;}
+  #view .hero p{font-size:.84375rem;}
 }
 
 /* ---------- 4 · Tarjetas sin flecha decorativa ---------- */
@@ -67,27 +67,27 @@
 .card:hover{border-color:color-mix(in srgb,var(--eje) 30%,var(--line));}
 
 /* ---------- 5 · Inicio: tres puertas sobre la misma biblioteca ---------- */
-body[data-view="home"]{--eje:var(--marca-verde);}
+body[data-view="home"]{--eje:var(--marca-verde-tx,var(--marca-verde));}
 .home-hero{margin:10px 0 20px;}
 .home-hero h2{
   font-family:var(--display);font-weight:800;
-  font-size:clamp(30px,5vw,42px);line-height:1.04;letter-spacing:-.022em;
+  font-size:clamp(1.875rem,5vw,2.625rem);line-height:1.04;letter-spacing:-.022em;
   margin:0 0 9px;color:var(--ink);
 }
-.home-hero p{color:var(--ink-2);font-size:14.5px;line-height:1.55;max-width:44em;margin:0;}
+.home-hero p{color:var(--ink-2);font-size:.90625rem;line-height:1.55;max-width:44em;margin:0;}
 
 .home-search{
   width:100%;display:flex;align-items:center;gap:10px;
   background:var(--card);border:1px solid var(--line);
   padding:14px 15px;margin-bottom:20px;cursor:text;
-  color:var(--muted);font-size:15px;text-align:left;
+  color:var(--muted);font-size:.9375rem;text-align:left;
   box-shadow:var(--soft-shadow);transition:border-color .15s ease,box-shadow .15s ease;
 }
 .home-search svg{width:16px;height:16px;flex:none;color:var(--marca-verde);}
 .home-search:hover{border-color:color-mix(in srgb,var(--marca-verde) 40%,var(--line));}
 
 .home-lbl{
-  font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;
+  font-family:'IBM Plex Mono',monospace;font-size:.75rem;letter-spacing:.14em;
   text-transform:uppercase;color:var(--muted);margin:22px 0 10px;
   display:flex;align-items:center;gap:9px;
 }
@@ -104,21 +104,21 @@ body[data-view="home"]{--eje:var(--marca-verde);}
 .door:hover{transform:translateY(-1px);border-color:color-mix(in srgb,var(--eje) 32%,var(--line));box-shadow:0 10px 26px rgba(1,62,49,.11);}
 .door:active{transform:none;}
 .door-head{display:flex;align-items:baseline;gap:10px;}
-.door-eje{font-family:var(--display);font-weight:800;font-size:18px;letter-spacing:-.01em;color:var(--ink);}
+.door-eje{font-family:var(--display);font-weight:800;font-size:1.125rem;letter-spacing:-.01em;color:var(--ink);}
 .door-n{
-  margin-left:auto;flex:none;font-family:'IBM Plex Mono',monospace;font-size:11px;
+  margin-left:auto;flex:none;font-family:'IBM Plex Mono',monospace;font-size:.75rem;
   color:var(--eje);background:color-mix(in srgb,var(--eje) 10%,var(--card));
   border-radius:999px;padding:2px 9px;
 }
 .door-txt{
   display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
-  margin-top:5px;font-size:13px;color:var(--ink-2);line-height:1.45;
+  margin-top:5px;font-size:.8125rem;color:var(--ink-2);line-height:1.45;
 }
 .door-vgi{--eje:var(--ink);}
 .door-opi{--eje:var(--paliativo);}
 .proto-note{
   margin:26px 0 4px;padding-top:14px;border-top:1px dashed var(--line);
-  font-size:12px;color:var(--muted);line-height:1.5;
+  font-size:.75rem;color:var(--muted);line-height:1.5;
 }
 
 body[data-view="home"] main{max-width:720px;}
@@ -139,7 +139,7 @@ body[data-view="home"] main{max-width:720px;}
 @media (max-width:959px){nav.tabs .tab-inicio{display:none;}}
 @media (min-width:960px){
   nav.tabs .tab-inicio{margin-bottom:12px;}
-  .nav-foot{font-size:10px;line-height:1.75;}
+  .nav-foot{font-size:.75rem;line-height:1.75;}
 }
 
 /* ---------- 7 · Resultado: el número respira ---------- */
